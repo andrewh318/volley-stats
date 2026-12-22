@@ -80,6 +80,36 @@ def _rally_is_truncated_at_start(rally: dict[str, Any], chunk_start: float) -> b
     return (float(rally["rallyStartSec"]) - chunk_start) <= 2.5
 
 
+def _stitch_straddling_rally(prev: dict[str, Any], cand: dict[str, Any]) -> dict[str, Any]:
+    """Combine a long rally that was cut off at chunk i end and resumed at chunk i+1 start."""
+    combined_events = list(prev["events"])
+    for ev in cand["events"]:
+        ev_ts = float(ev.get("timestampSec", 0.0))
+        ev_pid = str(ev.get("playerId", "")).strip().lower()
+        ev_cat = str(ev.get("category", "")).strip().lower()
+        # Skip duplicate event already captured in the overlap tail of prev
+        is_dup = any(
+            abs(float(p.get("timestampSec", 0.0)) - ev_ts) <= 2.2
+            and str(p.get("playerId", "")).strip().lower() == ev_pid
+            and str(p.get("category", "")).strip().lower() == ev_cat
+            for p in combined_events
+        )
+        if not is_dup:
+            combined_events.append(ev)
+
+    serving = prev["servingTeam"] if prev["servingTeam"] in ("us", "them") else cand["servingTeam"]
+    winner = cand["pointWinner"] if cand["pointWinner"] in ("us", "them") else prev["pointWinner"]
+    return {
+        "rallyStartSec": min(prev["rallyStartSec"], cand["rallyStartSec"]),
+        "rallyEndSec": max(prev["rallyEndSec"], cand["rallyEndSec"]),
+        "servingTeam": serving,
+        "pointWinner": winner,
+        "scoreBefore": prev.get("scoreBefore"),
+        "scoreAfter": cand.get("scoreAfter"),
+        "events": combined_events,
+    }
+
+
 def merge_chunks(chunk_outputs: list[dict[str, Any]], set_number: int = 1) -> list[dict[str, Any]]:
     """Merge overlapping chunk rally lists cleanly without duplicating boundary rallies."""
     ordered = sorted(chunk_outputs, key=lambda c: (int(c.get("chunkIndex", 0)), float(c.get("startSec", 0.0))))
@@ -108,8 +138,11 @@ def merge_chunks(chunk_outputs: list[dict[str, Any]], set_number: int = 1) -> li
                 prev_trunc = _rally_is_truncated_at_end(prev, prev_c_end)
                 cand_trunc = _rally_is_truncated_at_start(candidate, c_start)
 
-                # Prefer the non-truncated version; tie-break by richer event count / longer span
-                if prev_trunc and not cand_trunc:
+                if prev_trunc and cand_trunc:
+                    # Long rally straddling both chunk edges: stitch both halves together!
+                    stitched = _stitch_straddling_rally(prev, candidate)
+                    merged[-1] = (stitched, prev_c_start, c_end)
+                elif prev_trunc and not cand_trunc:
                     merged[-1] = (candidate, c_start, c_end)
                 elif cand_trunc and not prev_trunc:
                     continue

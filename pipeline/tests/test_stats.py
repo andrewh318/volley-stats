@@ -79,6 +79,51 @@ def test_merge_chunks_dedupes_overlap_and_prefers_untruncated_rally() -> None:
     assert merged[1]["scoreAfter"] == {"us": 2, "them": 0}
 
 
+def test_merge_chunks_stitches_long_straddling_rally() -> None:
+    chunk_0 = {
+        "chunkIndex": 0,
+        "startSec": 0.0,
+        "endSec": 120.0,
+        "rallies": [
+            {
+                "rallyStartSec": 96.0,
+                "rallyEndSec": 120.0,
+                "servingTeam": "us",
+                "pointWinner": "unknown",
+                "events": [
+                    {"timestampSec": 97.0, "playerId": "erica", "category": "serve", "outcome": "in_play"},
+                    {"timestampSec": 115.0, "playerId": "blair", "category": "pass", "outcome": "good"},
+                ],
+            }
+        ],
+    }
+    chunk_1 = {
+        "chunkIndex": 1,
+        "startSec": 110.0,
+        "endSec": 230.0,
+        "rallies": [
+            {
+                "rallyStartSec": 110.0,
+                "rallyEndSec": 131.0,
+                "servingTeam": "unknown",
+                "pointWinner": "them",
+                "events": [
+                    {"timestampSec": 115.5, "playerId": "blair", "category": "pass", "outcome": "good"},
+                    {"timestampSec": 130.0, "playerId": "kevin", "category": "spike", "outcome": "error", "errorDetail": "out"},
+                ],
+            }
+        ],
+    }
+    merged = merge_chunks([chunk_0, chunk_1], set_number=3)
+    assert len(merged) == 1
+    r = merged[0]
+    assert r["rallyStartSec"] == 96.0
+    assert r["rallyEndSec"] == 131.0
+    assert r["servingTeam"] == "us"
+    assert r["pointWinner"] == "them"
+    assert len(r["events"]) == 3  # blair overlap event deduped!
+
+
 def test_stat_aggregation_math_serves_passes_sr_spikes() -> None:
     players = [
         {"id": "selina", "name": "Selina"},
