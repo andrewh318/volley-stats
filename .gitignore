@@ -1,0 +1,21 @@
+# Local video cache and temporary analysis artifacts (never commit large media)
+.cache/
+*.mp4
+*.mkv
+*.webm
+*.mov
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+
+# Node / Web
+web/node_modules/
+web/dist/
+web/.vite/
+
+# OS / Editor
+.DS_Store
+Thumbs.db

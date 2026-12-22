@@ -1,0 +1,36 @@
+{
+  "teamName": "Weekly Social Volleyball",
+  "seasonName": "2026 Season",
+  "players": [
+    {
+      "id": "selina",
+      "name": "Selina",
+      "defaultNote": "Often wears #2"
+    },
+    {
+      "id": "erica",
+      "name": "Erica",
+      "defaultNote": "Often wears #12"
+    },
+    {
+      "id": "daniel",
+      "name": "Daniel",
+      "defaultNote": ""
+    },
+    {
+      "id": "jenny",
+      "name": "Jenny",
+      "defaultNote": ""
+    },
+    {
+      "id": "blair",
+      "name": "Blair",
+      "defaultNote": ""
+    },
+    {
+      "id": "kevin",
+      "name": "Kevin",
+      "defaultNote": ""
+    }
+  ]
+}

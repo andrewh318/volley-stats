@@ -1,0 +1,69 @@
+---
+name: analyze-volleyball-match
+description: Analyze weekly YouTube volleyball set videos using Antigravity multimodal video reading (zero external AI API key), compile player stat sheets and timestamped YouTube highlights, and publish to the GitHub Pages dashboard.
+---
+
+# Analyze Volleyball Match
+
+Follow this repeatable workflow whenever the user pastes one or more YouTube links for a weekly volleyball match.
+
+## Step 1: Prep Video & Extract Roster Frames
+
+Run `pipeline/fetch_and_prep.py` for each set URL:
+
+```powershell
+python -m pipeline.fetch_and_prep --url "<YOUTUBE_URL>"
+```
+
+This downloads the set to `.cache/videos/<video_id>/source.mp4`, generates a 6-frame `roster_contact_sheet.jpg`, and splits the video into 2-minute 720p timecode-stamped overlapping chunks (`chunk_00.mp4`, ...).
+
+## Step 2: Confirm Outfits & Court Side
+
+1. Read `.cache/videos/<video_id>/roster_frames/roster_contact_sheet.jpg` via `read_file`.
+2. Verify which side of the court our team is playing on (near / far / left / right) and match each player in `data/team.json` to their visible shirt/jersey/outfit for this match.
+3. If the user hasn't already provided outfit tags for this match, show the identified players and ask the user to confirm before analyzing all chunks. Save the confirmed outfits to `.cache/videos/<video_id>/outfits.json`.
+
+## Step 3: Analyze Chunks in Parallel (Antigravity Quota)
+
+Fan out across subagents (one per 1–2 chunks) using `invoke_subagent` (`TypeName: "self"` or custom analyzer). Give each subagent:
+- The exact chunk `.mp4` path(s) to read with `read_file`.
+- The exact `ourCourtSide` and `outfits` mapping for all players on our team (and tell it to ignore opponent touches except for determining `pointWinner` and whether our serve was an `ace` or our spike was a `kill` / `in_play` / `blocked`).
+- Exact timestamp rule: **Read the yellow `YT HH:MM:SS` overlay burned into the top-left corner of the video** and convert to exact seconds (`HH*3600 + MM*60 + SS`) so every event timestamp is accurate to ±1 second of the original YouTube video.
+- Strict event classification rubric:
+  - **Serves** (`category: "serve"`):
+    - `ace`: Legal serve by our player that lands in or is unreturnably shanked by opponents for an immediate point.
+    - `in_play`: Legal serve over the net and returned by opponents.
+    - `error`: Serve into the net or out of bounds (`errorDetail: "net" | "out"`).
+  - **Passes** (`category: "pass"`, `isServeReceive: true` ONLY on the first team contact returning an opponent's serve; `false` on defensive digs / free-ball passes):
+    - `good`: Clean, controlled pass to the setter zone where the setter moves minimally (1–2 steps) and can set comfortably in-system.
+    - `playable`: Kept alive on our side, but off-target so the setter had to run/chase or someone had to bump-set out of system.
+    - `shank`: Unplayable pass (misplayed out of bounds, shanked directly to floor, or bad overpass immediately killed/lost).
+  - **Spikes / Attacks** (`category: "spike"` — downward swings, tips, or deliberate attacking hits over the net; do not count defensive free balls):
+    - `kill`: Attack that immediately wins the point (hits floor, tools block out, or opponent cannot keep it alive).
+    - `in_play`: Attack goes over the net in-bounds and opponent digs/plays it.
+    - `error`: Attack goes out of bounds, into the net, or is stuffed straight back for an opponent point (`errorDetail: "out" | "net" | "blocked"`).
+  - **Optional highlight extras**: `block` (`stuff`) if a player gets a clean stuff block for a point.
+  - Set `isHighlight: true` for aces, kills, crisp good serve-receives / impressive defensive digs, and stuff blocks.
+  - Set `confidence: "low"` whenever occlusion, camera distance, or fast motion makes player identity or in/out uncertain, and explain why in `note`.
+- Each subagent writes its JSON directly to `.cache/videos/<video_id>/chunks_out/chunk_XX.json`.
+
+## Step 4: Merge, Validate, & Re-Check Low-Confidence Plays
+
+```powershell
+python -m pipeline.merge_and_validate `
+  --video-id "<video_id>" `
+  --match-id "<YYYY-MM-DD-week-N>" `
+  --title "<Match Title>" `
+  --opponent "<Opponent>" `
+  --set-number 1 `
+  --our-side "<near|far|left|right>" `
+  --outfits-json ".cache/videos/<video_id>/outfits.json"
+```
+
+Inspect any validation warnings or `low` confidence plays. Use `python -m pipeline.extract_zoom --video-id <id> --start <s1> --end <s2>` to inspect ambiguous plays at full resolution before finalizing.
+
+## Step 5: Publish to GitHub Pages
+
+1. Review the compiled Markdown stat table with the user.
+2. Run `cd web; npm run build` to verify the dashboard builds cleanly.
+3. Commit `data/matches/<match-id>.json` (and `data/team.json` if updated) and `git push origin main` — GitHub Actions automatically deploys to GitHub Pages.

@@ -1,0 +1,2032 @@
+{
+  "matchId": "2026-12-07-bye-week-vs-no17",
+  "date": "2026-12-07",
+  "title": "BYE WEEK vs No 17 is Still Single Lol",
+  "opponent": "No 17 is Still Single Lol",
+  "outfits": {
+    "selina": "Number 2 jersey",
+    "erica": "Number 12 jersey",
+    "daniel": "Black shirt (male)",
+    "jenny": "Black shirt (female)",
+    "blair": "Mint shirt",
+    "kevin": "Beige shirt"
+  },
+  "sets": [
+    {
+      "setNumber": 1,
+      "youtubeId": "5NnKdZHBcPQ",
+      "youtubeTitle": "BYE WEEK vs No 17 is Still Single Lol (07/12/26) - SET 1",
+      "durationSec": 1079.08,
+      "ourCourtSide": "near",
+      "finalScore": {
+        "us": 25,
+        "them": 21
+      },
+      "rallies": [
+        {
+          "rallyNumber": 1,
+          "rallyStartSec": 11.0,
+          "rallyEndSec": 14.0,
+          "servingTeam": "them",
+          "pointWinner": "us",
+          "scoreBefore": {
+            "us": 0,
+            "them": 0
+          },
+          "scoreAfter": {
+            "us": 1,
+            "them": 0
+          },
+          "events": []
+        },
+        {
+          "rallyNumber": 2,
+          "rallyStartSec": 25.0,
+          "rallyEndSec": 42.0,
+          "servingTeam": "us",
+          "pointWinner": "us",
+          "scoreBefore": {
+            "us": 1,
+            "them": 0
+          },
+          "scoreAfter": {
+            "us": 2,
+            "them": 0
+          },
+          "events": [
+            {
+              "id": "s1-r02-e01",
+              "timestampSec": 26.0,
+              "playerId": "blair",
+              "category": "serve",
+              "outcome": "in_play",
+              "errorDetail": null,
+              "isServeReceive": false,
+              "isHighlight": false,
+              "confidence": "high",
+              "note": "Float serve from back right in play to far court"
+            },
+            {
+              "id": "s1-r02-e02",
+              "timestampSec": 33.0,
+              "playerId": "blair",
+              "category": "pass",
+              "outcome": "playable",
+              "errorDetail": null,
+              "isServeReceive": false,
+              "isHighlight": false,
+              "confidence": "medium",
+              "note": "Overhead first-contact pass sent high back over the net"
+            },
+            {
+              "id": "s1-r02-e03",
+              "timestampSec": 36.0,
+              "playerId": "daniel",
+              "category": "pass",
+              "outcome": "good",
+              "errorDetail": null,
+              "isServeReceive": false,
+              "isHighlight": false,
+              "confidence": "medium",
+              "note": "Jump deflection/pass at the net to setter Selina"
+            },
+            {
+              "id": "s1-r02-e04",
+              "timestampSec": 39.0,
+              "playerId": "erica",
+              "category": "spike",
+              "outcome": "in_play",
+              "errorDetail": null,
+              "isServeReceive": false,
+              "isHighlight": false,
+              "confidence": "high",
+              "note": "Left-side attack over the net; opponent returns it out of bounds right"
+            }
+          ]
+        },
+        {
+          "rallyNumber": 3,
+          "rallyStartSec": 51.0,
+          "rallyEndSec": 65.0,
+          "servingTeam": "us",
+          "pointWinner": "them",
+          "scoreBefore": {
+            "us": 2,
+            "them": 0
+          },
+          "scoreAfter": {
+            "us": 2,
+            "them": 1
+          },
+          "events": [
+            {
+              "id": "s1-r03-e01",
+              "timestampSec": 52.0,
+              "playerId": "blair",
+              "category": "serve",
+              "outcome": "in_play",
+              "errorDetail": null,
+              "isServeReceive": false,
+              "isHighlight": false,
+              "confidence": "high",
+              "note": "Float serve in play to far left"
+            },
+            {
+              "id": "s1-r03-e02",
+              "timestampSec": 57.0,
+              "playerId": "jenny",
+              "category": "pass",
+              "outcome": "playable",
+              "errorDetail": null,
+              "isServeReceive": false,
+              "isHighlight": false,
+              "confidence": "high",
+              "note": "Back-left forearm dig kept alive toward left-middle for out-of-system set"
+            },
+            {
+              "id": "s1-r03-e03",
+              "timestampSec": 60.0,
+              "playerId": "daniel",
+              "category": "spike",
+              "outcome": "in_play",
+              "errorDetail": null,
+              "isServeReceive": false,
+              "isHighlight": false,
+              "confidence": "high",
+              "note": "Jump spike from front middle dug by opponent"
+            },
+            {
+              "id": "s1-r03-e04",
+              "timestampSec": 63.0,
+              "playerId": "blair",
+              "category": "pass",
+              "outcome": "shank",
+              "errorDetail": null,
+              "isServeReceive": false,
+              "isHighlight": false,
+              "confidence": "high",
+              "note": "Lunging dig on knees pops straight into/over the net for an immediate lost point"
+            }
+          ]
+        },
+        {
+          "rallyNumber": 4,
+          "rallyStartSec": 77.0,
+          "rallyEndSec": 81.0,
+          "servingTeam": "them",
+          "pointWinner": "them",
+          "scoreBefore": {
+            "us": 2,
+            "them": 1
+          },
+          "scoreAfter": {
+            "us": 2,
+            "them": 2
+          },
+          "events": [
+            {
+              "id": "s1-r04-e01",
+              "timestampSec": 79.0,
+              "playerId": "kevin",
+              "category": "pass",
+              "outcome": "shank",
+              "errorDetail": null,
+              "isServeReceive": true,
+              "isHighlight": false,
+              "confidence": "high",
+              "note": "Serve receive shanked far right past the referee stand"
+            }
+          ]
+        },
+        {
+          "rallyNumber": 5,
+          "rallyStartSec": 90.0,
+          "rallyEndSec": 93.0,
+          "servingTeam": "them",
+          "pointWinner": "us",
+          "scoreBefore": {
+            "us": 2,
+            "them": 2
+          },
+          "scoreAfter": {
+            "us": 3,
+            "them": 2
+          },
+          "events": []
+        },
+        {
+          "rallyNumber": 6,
+          "rallyStartSec": 104.0,
+          "rallyEndSec": 115.0,
+          "servingTeam": "us",
+          "pointWinner": "them",
+          "scoreBefore": {
+            "us": 3,
+            "them": 2
+          },
+          "scoreAfter": {
+            "us": 3,
+            "them": 3
+          },
+          "events": [
+            {
+              "id": "s1-r06-e01",
+              "timestampSec": 105.0,
+              "playerId": "erica",
+              "category": "serve",
+              "outcome": "in_play",
+              "errorDetail": null,
+              "isServeReceive": false,
+              "isHighlight": false,
+              "confidence": "high",
+              "note": "Standing float serve from back right in play to far court"
+            }
+          ]
+        },
+        {
+          "rallyNumber": 7,
+          "rallyStartSec": 125.0,
+          "rallyEndSec": 140.0,
+          "servingTeam": "them",
+          "pointWinner": "them",
+          "scoreBefore": {
+            "us": 3,
+            "them": 3
+          },
+          "scoreAfter": {
+            "us": 3,
+            "them": 4
+          },
+          "events": [
+            {
+              "id": "s1-r07-e01",
+              "timestampSec": 127.0,
+              "playerId": "jenny",
+              "category": "pass",
+              "outcome": "playable",
+              "errorDetail": null,
+              "isServeReceive": true,
+              "isHighlight": false,
+              "confidence": "high",
+              "note": "Serve receive drifts wide right forcing Selina out near the referee stand"
+            },
+            {
+              "id": "s1-r07-e02",
+              "timestampSec": 135.0,
+              "playerId": "jenny",
+              "category": "pass",
+              "outcome": "good",
+              "errorDetail": null,
+              "isServeReceive": false,
+              "isHighlight": false,
+              "confidence": "high",
+              "note": "Clean left-side forearm pass to setter Selina"
+            },
+            {
+              "id": "s1-r07-e03",
+              "timestampSec": 138.0,
+              "playerId": "daniel",
+              "category": "spike",
+              "outcome": "error",
+              "errorDetail": "out",
+              "isServeReceive": false,
+              "isHighlight": false,
+              "confidence": "high",
+              "note": "Front-middle jump spike hit out of bounds (referee signals out)"
+            }
+          ]
+        },
+        {
+          "rallyNumber": 8,
+          "rallyStartSec": 149.0,
+          "rallyEndSec": 155.0,
+          "servingTeam": "them",
+          "pointWinner": "us",
+          "scoreBefore": {
+            "us": 3,
+            "them": 4
+          },
+          "scoreAfter": {
+            "us": 4,
+            "them": 4
+          },
+          "events": [
+            {
+              "id": "s1-r08-e01",
+              "timestampSec": 151.0,
+              "playerId": "erica",
+              "category": "pass",
+              "outcome": "good",
+              "errorDetail": null,
+              "isServeReceive": true,
+              "isHighlight": true,
+              "confidence": "high",
+              "note": "Clean serve receive to middle-right setting up Kevin's kill"
+            },
+            {
+              "id": "s1-r08-e02",
+              "timestampSec": 154.0,
+              "playerId": "kevin",
+              "category": "spike",
+              "outcome": "kill",
+              "errorDetail": null,
+              "isServeReceive": false,
+              "isHighlight": true,
+              "confidence": "high",
+              "note": "Left-side outside spike kill to opponent mid-court"
+            }
+          ]
+        },
+        {
+          "rallyNumber": 9,
+          "rallyStartSec": 168.0,
+          "rallyEndSec": 190.0,
+          "servingTeam": "us",
+          "pointWinner": "us",
+          "scoreBefore": {
+            "us": 4,
+            "them": 4
+          },
+          "scoreAfter": {
+            "us": 5,
+            "them": 4
+          },
+          "events": [
+            {
+              "id": "s1-r09-e01",
+              "timestampSec": 169.0,
+              "playerId": "daniel",
+              "category": "serve",
+              "outcome": "in_play",
+              "errorDetail": null,
+              "isServeReceive": false,
+              "isHighlight": false,
+              "confidence": "high",
+              "note": "Standing float serve from back right in play to far court"
+            },
+            {
+              "id": "s1-r09-e02",
+              "timestampSec": 176.0,
+              "playerId": "daniel",
+              "category": "pass",
+              "outcome": "good",
+              "errorDetail": null,
+              "isServeReceive": false,
+              "isHighlight": false,
+              "confidence": "medium",
+              "note": "Clean back-left dig/pass to setter Blair"
+            },
+            {
+              "id": "s1-r09-e03",
+              "timestampSec": 178.0,
+              "playerId": "jenny",
+              "category": "spike",
+              "outcome": "in_play",
+              "errorDetail": null,
+              "isServeReceive": false,
+              "isHighlight": false,
+              "confidence": "high",
+              "note": "Front-middle attack over the net dug by opponent"
+            },
+            {
+              "id": "s1-r09-e04",
+              "timestampSec": 184.0,
+              "playerId": "erica",
+              "category": "pass",
+              "outcome": "playable",
+              "errorDetail": null,
+              "isServeReceive": false,
+              "isHighlight": false,
+              "confidence": "high",
+              "note": "Diving dig on knees in mid-court kept alive for Blair to bump-set"
+            },
+            {
+              "id": "s1-r09-e05",
+              "timestampSec": 187.0,
+              "playerId": "kevin",
+              "category": "spike",
+              "outcome": "kill",
+              "errorDetail": null,
+              "isServeReceive": false,
+              "isHighlight": true,
+              "confidence": "high",
+              "note": "Outside jump spike kill from front left off Blair's bump-set"
+            }
+          ]
+        },
+        {
+          "rallyNumber": 10,
+          "rallyStartSec": 200.0,
+          "rallyEndSec": 220.0,
+          "servingTeam": "us",
+          "pointWinner": "us",
+          "scoreBefore": {
+            "us": 5,
+            "them": 4
+          },
+          "scoreAfter": {
+            "us": 6,
+            "them": 4
+          },
+          "events": [
+            {
+              "id": "s1-r10-e01",
+              "timestampSec": 201.0,
+              "playerId": "daniel",
+              "category": "serve",
+              "outcome": "in_play",
+              "errorDetail": null,
+              "isServeReceive": false,
+              "isHighlight": false,
+              "confidence": "high",
+              "note": "Standing float serve from back right in play to far court"
+            },
+            {
+              "id": "s1-r10-e02",
+              "timestampSec": 206.0,
+              "playerId": "blair",
+              "category": "pass",
+              "outcome": "playable",
+              "errorDetail": null,
+              "isServeReceive": false,
+              "isHighlight": false,
+              "confidence": "high",
+              "note": "Jump overhead first-contact pass across to the left side"
+            },
+            {
+              "id": "s1-r10-e03",
+              "timestampSec": 215.0,
+              "playerId": "daniel",
+              "category": "pass",
+              "outcome": "good",
+              "errorDetail": null,
+              "isServeReceive": false,
+              "isHighlight": true,
+              "confidence": "high",
+              "note": "Sharp defensive dig off opponent middle spike to setter Blair"
+            },
+            {
+              "id": "s1-r10-e04",
+              "timestampSec": 218.0,
+              "playerId": "kevin",
+              "category": "spike",
+              "outcome": "kill",
+              "errorDetail": null,
+              "isServeReceive": false,
+              "isHighlight": true,
+              "confidence": "high",
+              "note": "Outside jump spike kill from front left off Blair's set"
+            }
+          ]
+        },
+        {
+          "rallyNumber": 11,
+          "rallyStartSec": 234.0,
+          "rallyEndSec": 258.0,
+          "servingTeam": "us",
+          "pointWinner": "us",
+          "scoreBefore": {
+            "us": 6,
+            "them": 4
+          },
+          "scoreAfter": {
+            "us": 7,
+            "them": 4
+          },
+          "events": [
+            {
+              "id": "s1-r11-e01",
+              "timestampSec": 235.0,
+              "playerId": "daniel",
+              "category": "serve",
+              "outcome": "in_play",
+              "errorDetail": null,
+              "isServeReceive": false,
+              "isHighlight": false,
+              "confidence": "high",
+              "note": "Standing float serve from back left returned by opponent"
+            },
+            {
+              "id": "s1-r11-e02",
+              "timestampSec": 242.0,
+              "playerId": "selina",
+              "category": "pass",
+              "outcome": "playable",
+              "errorDetail": null,
+              "isServeReceive": false,
+              "isHighlight": false,
+              "confidence": "medium",
+              "note": "Passes high opponent ball on the right side back across the net"
+            },
+            {
+              "id": "s1-r11-e03",
+              "timestampSec": 246.0,
+              "playerId": "daniel",
+              "category": "pass",
+              "outcome": "good",
+              "errorDetail": null,
+              "isServeReceive": false,
+              "isHighlight": false,
+              "confidence": "high",
+              "note": "Clean pass from back left directly to setter Jenny"
+            },
+            {
+              "id": "s1-r11-e04",
+              "timestampSec": 249.0,
+              "playerId": "blair",
+              "category": "spike",
+              "outcome": "in_play",
+              "errorDetail": null,
+              "isServeReceive": false,
+              "isHighlight": false,
+              "confidence": "high",
+              "note": "Right-side standing attack/roll shot dug and kept in play by opponent"
+            },
+            {
+              "id": "s1-r11-e05",
+              "timestampSec": 254.0,
+              "playerId": "kevin",
+              "category": "pass",
+              "outcome": "good",
+              "errorDetail": null,
+              "isServeReceive": false,
+              "isHighlight": false,
+              "confidence": "high",
+              "note": "Clean pass from left side to setter Jenny for an in-system attack"
+            },
+            {
+              "id": "s1-r11-e06",
+              "timestampSec": 257.0,
+              "playerId": "kevin",
+              "category": "spike",
+              "outcome": "kill",
+              "errorDetail": null,
+              "isServeReceive": false,
+              "isHighlight": true,
+              "confidence": "high",
+              "note": "Left-side jump spike kill through/past the double block"
+            }
+          ]
+        },
+        {
+          "rallyNumber": 12,
+          "rallyStartSec": 270.0,
+          "rallyEndSec": 276.0,
+          "servingTeam": "us",
+          "pointWinner": "them",
+          "scoreBefore": {
+            "us": 7,
+            "them": 4
+          },
+          "scoreAfter": {
+            "us": 7,
+            "them": 5
+          },
+          "events": [
+            {
+              "id": "s1-r12-e01",
+              "timestampSec": 271.0,
+              "playerId": "daniel",
+              "category": "serve",
+              "outcome": "in_play",
+              "errorDetail": null,
+              "isServeReceive": false,
+              "isHighlight": false,
+              "confidence": "high",
+              "note": "Standing float serve returned by opponent; opponent scores with tip into middle court"
+            }
+          ]
+        },
+        {
+          "rallyNumber": 13,
+          "rallyStartSec": 285.0,
+          "rallyEndSec": 291.0,
+          "servingTeam": "them",
+          "pointWinner": "us",
+          "scoreBefore": {
+            "us": 7,
+            "them": 5
+          },
+          "scoreAfter": {
+            "us": 8,
+            "them": 5
+          },
+          "events": [
+            {
+              "id": "s1-r13-e01",
+              "timestampSec": 287.0,
+              "playerId": "daniel",
+              "category": "pass",
+              "outcome": "playable",
+              "errorDetail": null,
+              "isServeReceive": true,
+              "isHighlight": false,
+              "confidence": "high",
+              "note": "Serve receive from back right goes slightly tight to the net; opponent commits net/attack error on the tight ball"
+            }
+          ]
+        },
+        {
+          "rallyNumber": 14,
+          "rallyStartSec": 309.0,
+          "rallyEndSec": 318.0,
+          "servingTeam": "us",
+          "pointWinner": "them",
+          "scoreBefore": {
+            "us": 8,
+            "them": 5
+          },
+          "scoreAfter": {
+            "us": 8,
+            "them": 6
+          },
+          "events": [
+            {
+              "id": "s1-r14-e01",
+              "timestampSec": 310.0,
+              "playerId": "selina",
+              "category": "serve",
+              "outcome": "in_play",
+              "errorDetail": null,
+              "isServeReceive": false,
+              "isHighlight": false,
+              "confidence": "high",
+              "note": "Standing float serve from back right returned by opponent; opponent wins point at the net after block/net fault call"
+            }
+          ]
+        },
+        {
+          "rallyNumber": 15,
+          "rallyStartSec": 336.0,
+          "rallyEndSec": 342.0,
+          "servingTeam": "them",
+          "pointWinner": "us",
+          "scoreBefore": {
+            "us": 8,
+            "them": 6
+          },
+          "scoreAfter": {
+            "us": 9,
+            "them": 6
+          },
+          "events": [
+            {
+              "id": "s1-r15-e01",
+              "timestampSec": 338.0,
+              "playerId": "daniel",
+              "category": "pass",
+              "outcome": "playable",
+              "errorDetail": null,
+              "isServeReceive": true,
+              "isHighlight": false,
+              "confidence": "high",
+              "note": "Serve receive from back middle pops high and wide right, forcing setter Blair to chase"
+            },
+            {
+              "id": "s1-r15-e02",
+              "timestampSec": 341.0,
+              "playerId": "kevin",
+              "category": "spike",
+              "outcome": "kill",
+              "errorDetail": null,
+              "isServeReceive": false,
+              "isHighlight": true,
+              "confidence": "high",
+              "note": "Left-side jump spike kill off Blair's out-of-system cross-court set"
+            }
+          ]
+        },
+        {
+          "rallyNumber": 16,
+          "rallyStartSec": 356.0,
+          "rallyEndSec": 369.0,
+          "servingTeam": "us",
+          "pointWinner": "them",
+          "scoreBefore": {
+            "us": 9,
+            "them": 6
+          },
+          "scoreAfter": {
+            "us": 9,
+            "them": 7
+          },
+          "events": [
+            {
+              "id": "s1-r16-e01",
+              "timestampSec": 357.0,
+              "playerId": "kevin",
+              "category": "serve",
+              "outcome": "in_play",
+              "errorDetail": null,
+              "isServeReceive": false,
+              "isHighlight": false,
+              "confidence": "high",
+              "note": "Standing serve from back middle returned by opponent"
+            },
+            {
+              "id": "s1-r16-e02",
+              "timestampSec": 363.0,
+              "playerId": "selina",
+              "category": "pass",
+              "outcome": "playable",
+              "errorDetail": null,
+              "isServeReceive": false,
+              "isHighlight": false,
+              "confidence": "high",
+              "note": "Saves ball popped up off Blair's block and overhead-passes it back across the net"
+            }
+          ]
+        },
+        {
+          "rallyNumber": 17,
+          "rallyStartSec": 386.0,
+          "rallyEndSec": 390.0,
+          "servingTeam": "them",
+          "pointWinner": "them",
+          "scoreBefore": {
+            "us": 9,
+            "them": 7
+          },
+          "scoreAfter": {
+            "us": 9,
+            "them": 8
+          },
+          "events": [
+            {
+              "id": "s1-r17-e01",
+              "timestampSec": 389.0,
+              "playerId": "daniel",
+              "category": "pass",
+              "outcome": "shank",
+              "errorDetail": null,
+              "isServeReceive": true,
+              "isHighlight": false,
+              "confidence": "high",
+              "note": "Shanks opponent serve wide to the left out of play"
+            }
+          ]
+        },
+        {
+          "rallyNumber": 18,
+          "rallyStartSec": 408.0,
+          "rallyEndSec": 415.0,
+          "servingTeam": "them",
+          "pointWinner": "us",
+          "scoreBefore": {
+            "us": 9,
+            "them": 8
+          },
+          "scoreAfter": {
+            "us": 10,
+            "them": 8
+          },
+          "events": [
+            {
+              "id": "s1-r18-e01",
+              "timestampSec": 410.0,
+              "playerId": "daniel",
+              "category": "pass",
+              "outcome": "good",
+              "errorDetail": null,
+              "isServeReceive": true,
+              "isHighlight": true,
+              "confidence": "high",
+              "note": "Clean serve receive from back left directly to setter Blair"
+            },
+            {
+              "id": "s1-r18-e02",
+              "timestampSec": 412.0,
+              "playerId": "blair",
+              "category": "spike",
+              "outcome": "kill",
+              "errorDetail": null,
+              "isServeReceive": false,
+              "isHighlight": true,
+              "confidence": "medium",
+              "note": "Jump setter back-dump/drifted back-set over the net drops untouched in the far-left corner for the point"
+            }
+          ]
+        },
+        {
+          "rallyNumber": 19,
+          "rallyStartSec": 431.0,
+          "rallyEndSec": 435.0,
+          "servingTeam": "us",
+          "pointWinner": "us",
+          "scoreBefore": {
+            "us": 10,
+            "them": 8
+          },
+          "scoreAfter": {
+            "us": 11,
+            "them": 8
+          },
+          "events": [
+            {
+              "id": "s1-r19-e01",
+              "timestampSec": 432.0,
+              "playerId": "jenny",
+              "category": "serve",
+              "outcome": "ace",
+              "errorDetail": null,
+              "isServeReceive": false,
+              "isHighlight": true,
+              "confidence": "high",
+              "note": "Standing float serve drops/shanks off opponent receiver for an ace"
+            }
+          ]
+        },
+        {
+          "rallyNumber": 20,
+          "rallyStartSec": 443.0,
+          "rallyEndSec": 467.0,
+          "servingTeam": "us",
+          "pointWinner": "us",
+          "scoreBefore": {
+            "us": 11,
+            "them": 8
+          },
+          "scoreAfter": {
+            "us": 12,
+            "them": 8
+          },
+          "events": [
+            {
+              "id": "s1-r20-e01",
+              "timestampSec": 444.0,
+              "playerId": "jenny",
+              "category": "serve",
+              "outcome": "in_play",
+              "errorDetail": null,
+              "isServeReceive": false,
+              "isHighlight": false,
+              "confidence": "high",
+              "note": "Standing overhand serve over the net, returned by opponents"
+            },
+            {
+              "id": "s1-r20-e02",
+              "timestampSec": 448.0,
+              "playerId": "selina",
+              "category": "pass",
+              "outcome": "good",
+              "errorDetail": null,
+              "isServeReceive": false,
+              "isHighlight": true,
+              "confidence": "high",
+              "note": "Clean forearm pass from back-right directly to setter Blair"
+            },
+            {
+              "id": "s1-r20-e03",
+              "timestampSec": 451.0,
+              "playerId": "daniel",
+              "category": "spike",
+              "outcome": "in_play",
+              "errorDetail": null,
+              "isServeReceive": false,
+              "isHighlight": false,
+              "confidence": "high",
+              "note": "Middle-left attack hit over the net, dug high by opponents"
+            },
+            {
+              "id": "s1-r20-e04",
+              "timestampSec": 457.0,
+              "playerId": "selina",
+              "category": "pass",
+              "outcome": "good",
+              "errorDetail": null,
+              "isServeReceive": false,
+              "isHighlight": true,
+              "confidence": "high",
+              "note": "Great defensive dig near the right sideline by the ref stand back to setter Blair"
+            },
+            {
+              "id": "s1-r20-e05",
+              "timestampSec": 460.0,
+              "playerId": "daniel",
+              "category": "spike",
+              "outcome": "in_play",
+              "errorDetail": null,
+              "isServeReceive": false,
+              "isHighlight": false,
+              "confidence": "high",
+              "note": "Middle attack over the net, dug by far court defense"
+            },
+            {
+              "id": "s1-r20-e06",
+              "timestampSec": 463.0,
+              "playerId": "kevin",
+              "category": "pass",
+              "outcome": "good",
+              "errorDetail": null,
+              "isServeReceive": false,
+              "isHighlight": false,
+              "confidence": "high",
+              "note": "Controlled free-ball pass from center-back to setter Blair"
+            },
+            {
+              "id": "s1-r20-e07",
+              "timestampSec": 464.0,
+              "playerId": "blair",
+              "category": "spike",
+              "outcome": "kill",
+              "errorDetail": null,
+              "isServeReceive": false,
+              "isHighlight": true,
+              "confidence": "medium",
+              "note": "High two-hand setter push/dump over the net on second touch that drops untouched on far court"
+            }
+          ]
+        },
+        {
+          "rallyNumber": 21,
+          "rallyStartSec": 481.0,
+          "rallyEndSec": 488.0,
+          "servingTeam": "us",
+          "pointWinner": "them",
+          "scoreBefore": {
+            "us": 12,
+            "them": 8
+          },
+          "scoreAfter": {
+            "us": 12,
+            "them": 9
+          },
+          "events": [
+            {
+              "id": "s1-r21-e01",
+              "timestampSec": 482.0,
+              "playerId": "jenny",
+              "category": "serve",
+              "outcome": "in_play",
+              "errorDetail": null,
+              "isServeReceive": false,
+              "isHighlight": false,
+              "confidence": "high",
+              "note": "Standing overhand serve in play; opponents win point off right-pin attack past/off block"
+            }
+          ]
+        },
+        {
+          "rallyNumber": 22,
+          "rallyStartSec": 511.0,
+          "rallyEndSec": 517.0,
+          "servingTeam": "them",
+          "pointWinner": "them",
+          "scoreBefore": {
+            "us": 12,
+            "them": 9
+          },
+          "scoreAfter": {
+            "us": 12,
+            "them": 10
+          },
+          "events": [
+            {
+              "id": "s1-r22-e01",
+              "timestampSec": 513.0,
+              "playerId": "jenny",
+              "category": "pass",
+              "outcome": "good",
+              "errorDetail": null,
+              "isServeReceive": true,
+              "isHighlight": true,
+              "confidence": "high",
+              "note": "Clean serve-receive pass from back-right directly to setter Blair"
+            },
+            {
+              "id": "s1-r22-e02",
+              "timestampSec": 515.0,
+              "playerId": "erica",
+              "category": "spike",
+              "outcome": "error",
+              "errorDetail": "out",
+              "isServeReceive": false,
+              "isHighlight": false,
+              "confidence": "high",
+              "note": "Outside left pin spike sails out of bounds (ref signals out)"
+            }
+          ]
+        },
+        {
+          "rallyNumber": 23,
+          "rallyStartSec": 532.0,
+          "rallyEndSec": 537.0,
+          "servingTeam": "them",
+          "pointWinner": "them",
+          "scoreBefore": {
+            "us": 12,
+            "them": 10
+          },
+          "scoreAfter": {
+            "us": 12,
+            "them": 11
+          },
+          "events": [
+            {
+              "id": "s1-r23-e01",
+              "timestampSec": 533.0,
+              "playerId": "jenny",
+              "category": "pass",
+              "outcome": "shank",
+              "errorDetail": null,
+              "isServeReceive": true,
+              "isHighlight": false,
+              "confidence": "medium",
+              "note": "Serve-receive pass from back-right drifts tight onto the net; Blair loses the joust at the net and point is lost"
+            }
+          ]
+        },
+        {
+          "rallyNumber": 24,
+          "rallyStartSec": 548.0,
+          "rallyEndSec": 551.0,
+          "servingTeam": "them",
+          "pointWinner": "us",
+          "scoreBefore": {
+            "us": 12,
+            "them": 11
+          },
+          "scoreAfter": {
+            "us": 13,
+            "them": 11
+          },
+          "events": []
+        },
+        {
+          "rallyNumber": 25,
+          "rallyStartSec": 562.0,
+          "rallyEndSec": 567.0,
+          "servingTeam": "us",
+          "pointWinner": "us",
+          "scoreBefore": {
+            "us": 13,
+            "them": 11
+          },
+          "scoreAfter": {
+            "us": 14,
+            "them": 11
+          },
+          "events": [
+            {
+              "id": "s1-r25-e01",
+              "timestampSec": 563.0,
+              "playerId": "blair",
+              "category": "serve",
+              "outcome": "ace",
+              "errorDetail": null,
+              "isServeReceive": false,
+              "isHighlight": true,
+              "confidence": "high",
+              "note": "Deep overhand float serve ace; opponent shanks serve-receive unplayably"
+            }
+          ]
+        },
+        {
+          "rallyNumber": 26,
+          "rallyStartSec": 579.0,
+          "rallyEndSec": 590.0,
+          "servingTeam": "us",
+          "pointWinner": "us",
+          "scoreBefore": {
+            "us": 14,
+            "them": 11
+          },
+          "scoreAfter": {
+            "us": 15,
+            "them": 11
+          },
+          "events": [
+            {
+              "id": "s1-r26-e01",
+              "timestampSec": 580.0,
+              "playerId": "blair",
+              "category": "serve",
+              "outcome": "in_play",
+              "errorDetail": null,
+              "isServeReceive": false,
+              "isHighlight": false,
+              "confidence": "high",
+              "note": "Overhand serve over the net, returned high by opponents"
+            },
+            {
+              "id": "s1-r26-e02",
+              "timestampSec": 584.0,
+              "playerId": "erica",
+              "category": "pass",
+              "outcome": "playable",
+              "errorDetail": null,
+              "isServeReceive": false,
+              "isHighlight": false,
+              "confidence": "medium",
+              "note": "Forearm pass on the left side off opponent return; Blair sprints across to left-center to set outside"
+            },
+            {
+              "id": "s1-r26-e03",
+              "timestampSec": 588.0,
+              "playerId": "jenny",
+              "category": "spike",
+              "outcome": "kill",
+              "errorDetail": null,
+              "isServeReceive": false,
+              "isHighlight": true,
+              "confidence": "high",
+              "note": "Left-pin attack hit over the net that scores directly on the far court"
+            }
+          ]
+        },
+        {
+          "rallyNumber": 27,
+          "rallyStartSec": 608.0,
+          "rallyEndSec": 615.0,
+          "servingTeam": "us",
+          "pointWinner": "us",
+          "scoreBefore": {
+            "us": 15,
+            "them": 11
+          },
+          "scoreAfter": {
+            "us": 16,
+            "them": 11
+          },
+          "events": [
+            {
+              "id": "s1-r27-e01",
+              "timestampSec": 609.0,
+              "playerId": "blair",
+              "category": "serve",
+              "outcome": "in_play",
+              "errorDetail": null,
+              "isServeReceive": false,
+              "isHighlight": false,
+              "confidence": "high",
+              "note": "Overhand serve in play; opponents commit return/antenna error on the far side"
+            }
+          ]
+        },
+        {
+          "rallyNumber": 28,
+          "rallyStartSec": 626.0,
+          "rallyEndSec": 639.0,
+          "servingTeam": "us",
+          "pointWinner": "us",
+          "scoreBefore": {
+            "us": 16,
+            "them": 11
+          },
+          "scoreAfter": {
+            "us": 17,
+            "them": 11
+          },
+          "events": [
+            {
+              "id": "s1-r28-e01",
+              "timestampSec": 627.0,
+              "playerId": "blair",
+              "category": "serve",
+              "outcome": "in_play",
+              "errorDetail": null,
+              "isServeReceive": false,
+              "isHighlight": false,
+              "confidence": "high",
+              "note": "Overhand serve in play, passed by opponents"
+            },
+            {
+              "id": "s1-r28-e02",
+              "timestampSec": 633.0,
+              "playerId": "erica",
+              "category": "pass",
+              "outcome": "good",
+              "errorDetail": null,
+              "isServeReceive": false,
+              "isHighlight": true,
+              "confidence": "high",
+              "note": "Clean defensive dig on the left side directly to setter Blair"
+            },
+            {
+              "id": "s1-r28-e03",
+              "timestampSec": 636.0,
+              "playerId": "daniel",
+              "category": "spike",
+              "outcome": "kill",
+              "errorDetail": null,
+              "isServeReceive": false,
+              "isHighlight": true,
+              "confidence": "high",
+              "note": "Middle attack spike that opponents cannot keep in play, scoring directly"
+            }
+          ]
+        },
+        {
+          "rallyNumber": 29,
+          "rallyStartSec": 652.0,
+          "rallyEndSec": 657.0,
+          "servingTeam": "us",
+          "pointWinner": "us",
+          "scoreBefore": {
+            "us": 17,
+            "them": 11
+          },
+          "scoreAfter": {
+            "us": 18,
+            "them": 11
+          },
+          "events": [
+            {
+              "id": "s1-r29-e01",
+              "timestampSec": 653.0,
+              "playerId": "blair",
+              "category": "serve",
+              "outcome": "ace",
+              "errorDetail": null,
+              "isServeReceive": false,
+              "isHighlight": true,
+              "confidence": "high",
+              "note": "Overhand float serve ace; opponent shanks serve-receive unplayably out to the far left"
+            }
+          ]
+        },
+        {
+          "rallyNumber": 30,
+          "rallyStartSec": 671.0,
+          "rallyEndSec": 691.0,
+          "servingTeam": "us",
+          "pointWinner": "them",
+          "scoreBefore": {
+            "us": 18,
+            "them": 11
+          },
+          "scoreAfter": {
+            "us": 18,
+            "them": 12
+          },
+          "events": [
+            {
+              "id": "s1-r30-e01",
+              "timestampSec": 672.0,
+              "playerId": "blair",
+              "category": "serve",
+              "outcome": "in_play",
+              "errorDetail": null,
+              "isServeReceive": false,
+              "isHighlight": false,
+              "confidence": "high",
+              "note": "Legal float serve over the net, opponent receives and plays"
+            },
+            {
+              "id": "s1-r30-e02",
+              "timestampSec": 678.0,
+              "playerId": "blair",
+              "category": "pass",
+              "outcome": "good",
+              "errorDetail": null,
+              "isServeReceive": false,
+              "isHighlight": false,
+              "confidence": "high",
+              "note": "Clean defensive pass from right-center straight to Daniel at the net"
+            },
+            {
+              "id": "s1-r30-e03",
+              "timestampSec": 680.0,
+              "playerId": "jenny",
+              "category": "spike",
+              "outcome": "in_play",
+              "errorDetail": null,
+              "isServeReceive": false,
+              "isHighlight": false,
+              "confidence": "high",
+              "note": "Left-side attack over the net dug by opponent"
+            },
+            {
+              "id": "s1-r30-e04",
+              "timestampSec": 686.0,
+              "playerId": "erica",
+              "category": "pass",
+              "outcome": "good",
+              "errorDetail": null,
+              "isServeReceive": false,
+              "isHighlight": false,
+              "confidence": "high",
+              "note": "Controlled first-touch pass from left side to Blair at right-center net"
+            },
+            {
+              "id": "s1-r30-e05",
+              "timestampSec": 690.0,
+              "playerId": "erica",
+              "category": "spike",
+              "outcome": "error",
+              "errorDetail": "net",
+              "isServeReceive": false,
+              "isHighlight": false,
+              "confidence": "high",
+              "note": "Left-front jump attack hits into the net"
+            }
+          ]
+        },
+        {
+          "rallyNumber": 31,
+          "rallyStartSec": 702.0,
+          "rallyEndSec": 721.0,
+          "servingTeam": "them",
+          "pointWinner": "us",
+          "scoreBefore": {
+            "us": 18,
+            "them": 12
+          },
+          "scoreAfter": {
+            "us": 19,
+            "them": 12
+          },
+          "events": [
+            {
+              "id": "s1-r31-e01",
+              "timestampSec": 704.0,
+              "playerId": "selina",
+              "category": "pass",
+              "outcome": "good",
+              "errorDetail": null,
+              "isServeReceive": true,
+              "isHighlight": true,
+              "confidence": "high",
+              "note": "Sharp serve-receive pass from left-back directly to Blair in setter zone"
+            },
+            {
+              "id": "s1-r31-e02",
+              "timestampSec": 708.0,
+              "playerId": "daniel",
+              "category": "spike",
+              "outcome": "in_play",
+              "errorDetail": null,
+              "isServeReceive": false,
+              "isHighlight": false,
+              "confidence": "high",
+              "note": "Left-pin jump spike over the net dug by opponent"
+            },
+            {
+              "id": "s1-r31-e03",
+              "timestampSec": 713.0,
+              "playerId": "erica",
+              "category": "pass",
+              "outcome": "good",
+              "errorDetail": null,
+              "isServeReceive": false,
+              "isHighlight": false,
+              "confidence": "high",
+              "note": "Clean free-ball pass from right sideline to Blair at center-right net"
+            },
+            {
+              "id": "s1-r31-e04",
+              "timestampSec": 716.0,
+              "playerId": "daniel",
+              "category": "spike",
+              "outcome": "in_play",
+              "errorDetail": null,
+              "isServeReceive": false,
+              "isHighlight": false,
+              "confidence": "high",
+              "note": "Middle-front jump attack dug by opponent before opponent hits out on next play"
+            }
+          ]
+        },
+        {
+          "rallyNumber": 32,
+          "rallyStartSec": 735.0,
+          "rallyEndSec": 753.0,
+          "servingTeam": "us",
+          "pointWinner": "us",
+          "scoreBefore": {
+            "us": 19,
+            "them": 12
+          },
+          "scoreAfter": {
+            "us": 20,
+            "them": 12
+          },
+          "events": [
+            {
+              "id": "s1-r32-e01",
+              "timestampSec": 736.0,
+              "playerId": "erica",
+              "category": "serve",
+              "outcome": "in_play",
+              "errorDetail": null,
+              "isServeReceive": false,
+              "isHighlight": false,
+              "confidence": "high",
+              "note": "Legal serve over the net received by opponent"
+            },
+            {
+              "id": "s1-r32-e02",
+              "timestampSec": 741.0,
+              "playerId": "selina",
+              "category": "pass",
+              "outcome": "playable",
+              "errorDetail": null,
+              "isServeReceive": false,
+              "isHighlight": false,
+              "confidence": "medium",
+              "note": "Off-target pop-up drifting out past right sideline, chased down out of bounds by Blair"
+            },
+            {
+              "id": "s1-r32-e03",
+              "timestampSec": 749.0,
+              "playerId": "erica",
+              "category": "pass",
+              "outcome": "good",
+              "errorDetail": null,
+              "isServeReceive": false,
+              "isHighlight": true,
+              "confidence": "high",
+              "note": "Great kneeling defensive dig in middle-back straight to Blair at the net"
+            },
+            {
+              "id": "s1-r32-e04",
+              "timestampSec": 752.0,
+              "playerId": "kevin",
+              "category": "spike",
+              "outcome": "kill",
+              "errorDetail": null,
+              "isServeReceive": false,
+              "isHighlight": true,
+              "confidence": "high",
+              "note": "Left-pin jump spike kill cross-court to far floor"
+            }
+          ]
+        },
+        {
+          "rallyNumber": 33,
+          "rallyStartSec": 770.0,
+          "rallyEndSec": 773.0,
+          "servingTeam": "us",
+          "pointWinner": "them",
+          "scoreBefore": {
+            "us": 20,
+            "them": 12
+          },
+          "scoreAfter": {
+            "us": 20,
+            "them": 13
+          },
+          "events": [
+            {
+              "id": "s1-r33-e01",
+              "timestampSec": 771.0,
+              "playerId": "erica",
+              "category": "serve",
+              "outcome": "error",
+              "errorDetail": "out",
+              "isServeReceive": false,
+              "isHighlight": false,
+              "confidence": "high",
+              "note": "Serve sails long/wide out of bounds on far left side"
+            }
+          ]
+        },
+        {
+          "rallyNumber": 34,
+          "rallyStartSec": 781.0,
+          "rallyEndSec": 791.0,
+          "servingTeam": "them",
+          "pointWinner": "them",
+          "scoreBefore": {
+            "us": 20,
+            "them": 13
+          },
+          "scoreAfter": {
+            "us": 20,
+            "them": 14
+          },
+          "events": [
+            {
+              "id": "s1-r34-e01",
+              "timestampSec": 783.0,
+              "playerId": "blair",
+              "category": "pass",
+              "outcome": "playable",
+              "errorDetail": null,
+              "isServeReceive": true,
+              "isHighlight": false,
+              "confidence": "high",
+              "note": "Lunging short-serve receive near front-center; Daniel pushes free ball over out of system"
+            },
+            {
+              "id": "s1-r34-e02",
+              "timestampSec": 789.0,
+              "playerId": "selina",
+              "category": "pass",
+              "outcome": "shank",
+              "errorDetail": null,
+              "isServeReceive": false,
+              "isHighlight": false,
+              "confidence": "high",
+              "note": "Diving dig on right side deflects unplayably out of bounds past the referee stand"
+            }
+          ]
+        },
+        {
+          "rallyNumber": 35,
+          "rallyStartSec": 801.0,
+          "rallyEndSec": 813.0,
+          "servingTeam": "them",
+          "pointWinner": "us",
+          "scoreBefore": {
+            "us": 20,
+            "them": 14
+          },
+          "scoreAfter": {
+            "us": 21,
+            "them": 14
+          },
+          "events": [
+            {
+              "id": "s1-r35-e01",
+              "timestampSec": 804.0,
+              "playerId": "selina",
+              "category": "pass",
+              "outcome": "playable",
+              "errorDetail": null,
+              "isServeReceive": true,
+              "isHighlight": false,
+              "confidence": "high",
+              "note": "Serve-receive pass off-target toward right sideline, forcing Blair to push a high free ball over"
+            }
+          ]
+        },
+        {
+          "rallyNumber": 36,
+          "rallyStartSec": 827.0,
+          "rallyEndSec": 847.0,
+          "servingTeam": "us",
+          "pointWinner": "them",
+          "scoreBefore": {
+            "us": 21,
+            "them": 14
+          },
+          "scoreAfter": {
+            "us": 21,
+            "them": 15
+          },
+          "events": [
+            {
+              "id": "s1-r36-e01",
+              "timestampSec": 828.0,
+              "playerId": "daniel",
+              "category": "serve",
+              "outcome": "in_play",
+              "errorDetail": null,
+              "isServeReceive": false,
+              "isHighlight": false,
+              "confidence": "high",
+              "note": "Legal serve over the net received by opponent"
+            },
+            {
+              "id": "s1-r36-e02",
+              "timestampSec": 833.0,
+              "playerId": "blair",
+              "category": "pass",
+              "outcome": "playable",
+              "errorDetail": null,
+              "isServeReceive": false,
+              "isHighlight": false,
+              "confidence": "high",
+              "note": "Low lunging dig on right side keeps rally alive out of system; Daniel sends high free ball over"
+            },
+            {
+              "id": "s1-r36-e03",
+              "timestampSec": 842.0,
+              "playerId": "erica",
+              "category": "pass",
+              "outcome": "good",
+              "errorDetail": null,
+              "isServeReceive": false,
+              "isHighlight": true,
+              "confidence": "high",
+              "note": "Clean defensive dig from back-center straight to Blair at right-front net"
+            },
+            {
+              "id": "s1-r36-e04",
+              "timestampSec": 846.0,
+              "playerId": "kevin",
+              "category": "spike",
+              "outcome": "error",
+              "errorDetail": "out",
+              "isServeReceive": false,
+              "isHighlight": false,
+              "confidence": "high",
+              "note": "Left-pin jump spike sails long/wide out of bounds on far court"
+            }
+          ]
+        },
+        {
+          "rallyNumber": 37,
+          "rallyStartSec": 859.0,
+          "rallyEndSec": 866.0,
+          "servingTeam": "them",
+          "pointWinner": "them",
+          "scoreBefore": {
+            "us": 21,
+            "them": 15
+          },
+          "scoreAfter": {
+            "us": 21,
+            "them": 16
+          },
+          "events": [
+            {
+              "id": "s1-r37-e01",
+              "timestampSec": 861.0,
+              "playerId": "kevin",
+              "category": "pass",
+              "outcome": "good",
+              "errorDetail": null,
+              "isServeReceive": true,
+              "isHighlight": true,
+              "confidence": "high",
+              "note": "Clean serve-receive pass from left-back directly to Blair at center net"
+            },
+            {
+              "id": "s1-r37-e02",
+              "timestampSec": 864.0,
+              "playerId": "jenny",
+              "category": "spike",
+              "outcome": "in_play",
+              "errorDetail": null,
+              "isServeReceive": false,
+              "isHighlight": false,
+              "confidence": "high",
+              "note": "Middle-left jump attack/tip over the net to far right, countered by opponent winner down right line"
+            }
+          ]
+        },
+        {
+          "rallyNumber": 38,
+          "rallyStartSec": 884.0,
+          "rallyEndSec": 890.0,
+          "servingTeam": "them",
+          "pointWinner": "us",
+          "scoreBefore": {
+            "us": 21,
+            "them": 16
+          },
+          "scoreAfter": {
+            "us": 22,
+            "them": 16
+          },
+          "events": [
+            {
+              "id": "s1-r38-e01",
+              "timestampSec": 885.0,
+              "playerId": "erica",
+              "category": "pass",
+              "outcome": "good",
+              "errorDetail": null,
+              "isServeReceive": true,
+              "isHighlight": true,
+              "confidence": "high",
+              "note": "Clean forearm serve receive from middle-back high to setter Blair"
+            },
+            {
+              "id": "s1-r38-e02",
+              "timestampSec": 888.0,
+              "playerId": "kevin",
+              "category": "spike",
+              "outcome": "kill",
+              "errorDetail": null,
+              "isServeReceive": false,
+              "isHighlight": true,
+              "confidence": "high",
+              "note": "Left-pin outside spike kill cross-court onto far court"
+            }
+          ]
+        },
+        {
+          "rallyNumber": 39,
+          "rallyStartSec": 905.0,
+          "rallyEndSec": 912.0,
+          "servingTeam": "us",
+          "pointWinner": "them",
+          "scoreBefore": {
+            "us": 22,
+            "them": 16
+          },
+          "scoreAfter": {
+            "us": 22,
+            "them": 17
+          },
+          "events": [
+            {
+              "id": "s1-r39-e01",
+              "timestampSec": 905.0,
+              "playerId": "selina",
+              "category": "serve",
+              "outcome": "in_play",
+              "errorDetail": null,
+              "isServeReceive": false,
+              "isHighlight": false,
+              "confidence": "high",
+              "note": "Standing float serve over the net, returned in play by opponent"
+            }
+          ]
+        },
+        {
+          "rallyNumber": 40,
+          "rallyStartSec": 925.0,
+          "rallyEndSec": 930.0,
+          "servingTeam": "them",
+          "pointWinner": "them",
+          "scoreBefore": {
+            "us": 22,
+            "them": 17
+          },
+          "scoreAfter": {
+            "us": 22,
+            "them": 18
+          },
+          "events": [
+            {
+              "id": "s1-r40-e01",
+              "timestampSec": 927.0,
+              "playerId": "selina",
+              "category": "pass",
+              "outcome": "good",
+              "errorDetail": null,
+              "isServeReceive": true,
+              "isHighlight": false,
+              "confidence": "high",
+              "note": "High serve receive from back-right to setter Blair (subsequent 2nd-touch set drifted tight/over net and opponent middle slammed it down)"
+            }
+          ]
+        },
+        {
+          "rallyNumber": 41,
+          "rallyStartSec": 940.0,
+          "rallyEndSec": 946.0,
+          "servingTeam": "them",
+          "pointWinner": "us",
+          "scoreBefore": {
+            "us": 22,
+            "them": 18
+          },
+          "scoreAfter": {
+            "us": 23,
+            "them": 18
+          },
+          "events": [
+            {
+              "id": "s1-r41-e01",
+              "timestampSec": 941.0,
+              "playerId": "daniel",
+              "category": "pass",
+              "outcome": "good",
+              "errorDetail": null,
+              "isServeReceive": true,
+              "isHighlight": true,
+              "confidence": "high",
+              "note": "Clean overhead serve receive from middle-back straight to setter Blair"
+            },
+            {
+              "id": "s1-r41-e02",
+              "timestampSec": 945.0,
+              "playerId": "kevin",
+              "category": "spike",
+              "outcome": "kill",
+              "errorDetail": null,
+              "isServeReceive": false,
+              "isHighlight": true,
+              "confidence": "high",
+              "note": "Outside left-pin spike kill off Blair's set; opponent dives unsuccessfully"
+            }
+          ]
+        },
+        {
+          "rallyNumber": 42,
+          "rallyStartSec": 959.0,
+          "rallyEndSec": 968.0,
+          "servingTeam": "us",
+          "pointWinner": "them",
+          "scoreBefore": {
+            "us": 23,
+            "them": 18
+          },
+          "scoreAfter": {
+            "us": 23,
+            "them": 19
+          },
+          "events": [
+            {
+              "id": "s1-r42-e01",
+              "timestampSec": 959.0,
+              "playerId": "kevin",
+              "category": "serve",
+              "outcome": "in_play",
+              "errorDetail": null,
+              "isServeReceive": false,
+              "isHighlight": false,
+              "confidence": "high",
+              "note": "Float serve deep in play to far court"
+            },
+            {
+              "id": "s1-r42-e02",
+              "timestampSec": 965.0,
+              "playerId": "selina",
+              "category": "pass",
+              "outcome": "good",
+              "errorDetail": null,
+              "isServeReceive": false,
+              "isHighlight": true,
+              "confidence": "high",
+              "note": "Sliding defensive dig on right side off opponent's right-side attack, straight to setter Blair"
+            },
+            {
+              "id": "s1-r42-e03",
+              "timestampSec": 967.0,
+              "playerId": "erica",
+              "category": "spike",
+              "outcome": "error",
+              "errorDetail": "out",
+              "isServeReceive": false,
+              "isHighlight": false,
+              "confidence": "high",
+              "note": "Left-pin outside attack hit wide/long out of bounds past far-left sideline"
+            }
+          ]
+        },
+        {
+          "rallyNumber": 43,
+          "rallyStartSec": 985.0,
+          "rallyEndSec": 991.0,
+          "servingTeam": "them",
+          "pointWinner": "us",
+          "scoreBefore": {
+            "us": 23,
+            "them": 19
+          },
+          "scoreAfter": {
+            "us": 24,
+            "them": 19
+          },
+          "events": [
+            {
+              "id": "s1-r43-e01",
+              "timestampSec": 986.5,
+              "playerId": "daniel",
+              "category": "pass",
+              "outcome": "playable",
+              "errorDetail": null,
+              "isServeReceive": true,
+              "isHighlight": false,
+              "confidence": "high",
+              "note": "Serve receive from back-left pushed high toward right sideline, forcing Blair to chase"
+            },
+            {
+              "id": "s1-r43-e02",
+              "timestampSec": 989.5,
+              "playerId": "jenny",
+              "category": "spike",
+              "outcome": "kill",
+              "errorDetail": null,
+              "isServeReceive": false,
+              "isHighlight": true,
+              "confidence": "medium",
+              "note": "Out-of-system right-pin attack over the net; opponent dives and shanks it out past the ref stand"
+            }
+          ]
+        },
+        {
+          "rallyNumber": 44,
+          "rallyStartSec": 1007.0,
+          "rallyEndSec": 1013.0,
+          "servingTeam": "us",
+          "pointWinner": "them",
+          "scoreBefore": {
+            "us": 24,
+            "them": 19
+          },
+          "scoreAfter": {
+            "us": 24,
+            "them": 20
+          },
+          "events": [
+            {
+              "id": "s1-r44-e01",
+              "timestampSec": 1007.0,
+              "playerId": "jenny",
+              "category": "serve",
+              "outcome": "in_play",
+              "errorDetail": null,
+              "isServeReceive": false,
+              "isHighlight": false,
+              "confidence": "high",
+              "note": "Float serve over the net, passed in play by opponent"
+            }
+          ]
+        },
+        {
+          "rallyNumber": 45,
+          "rallyStartSec": 1029.0,
+          "rallyEndSec": 1041.0,
+          "servingTeam": "them",
+          "pointWinner": "them",
+          "scoreBefore": {
+            "us": 24,
+            "them": 20
+          },
+          "scoreAfter": {
+            "us": 24,
+            "them": 21
+          },
+          "events": [
+            {
+              "id": "s1-r45-e01",
+              "timestampSec": 1031.0,
+              "playerId": "selina",
+              "category": "pass",
+              "outcome": "good",
+              "errorDetail": null,
+              "isServeReceive": true,
+              "isHighlight": true,
+              "confidence": "high",
+              "note": "Sharp forearm serve receive from back-left directly to setter Blair"
+            },
+            {
+              "id": "s1-r45-e02",
+              "timestampSec": 1034.0,
+              "playerId": "erica",
+              "category": "spike",
+              "outcome": "in_play",
+              "errorDetail": null,
+              "isServeReceive": false,
+              "isHighlight": false,
+              "confidence": "high",
+              "note": "Left-pin outside spike dug up by opponent on far-left"
+            },
+            {
+              "id": "s1-r45-e03",
+              "timestampSec": 1037.0,
+              "playerId": "jenny",
+              "category": "pass",
+              "outcome": "good",
+              "errorDetail": null,
+              "isServeReceive": false,
+              "isHighlight": true,
+              "confidence": "high",
+              "note": "Low crouched pass/dig on right-mid off opponent free-ball return, cleanly to setter Blair"
+            },
+            {
+              "id": "s1-r45-e04",
+              "timestampSec": 1040.0,
+              "playerId": "erica",
+              "category": "spike",
+              "outcome": "error",
+              "errorDetail": "out",
+              "isServeReceive": false,
+              "isHighlight": false,
+              "confidence": "high",
+              "note": "Left-pin attack hit long out of bounds down the left line (ref signals out)"
+            }
+          ]
+        },
+        {
+          "rallyNumber": 46,
+          "rallyStartSec": 1053.0,
+          "rallyEndSec": 1063.0,
+          "servingTeam": "them",
+          "pointWinner": "us",
+          "scoreBefore": {
+            "us": 24,
+            "them": 21
+          },
+          "scoreAfter": {
+            "us": 25,
+            "them": 21
+          },
+          "events": [
+            {
+              "id": "s1-r46-e01",
+              "timestampSec": 1055.0,
+              "playerId": "selina",
+              "category": "pass",
+              "outcome": "good",
+              "errorDetail": null,
+              "isServeReceive": true,
+              "isHighlight": true,
+              "confidence": "high",
+              "note": "Clean serve receive from left-mid high to setter Blair at right-front"
+            },
+            {
+              "id": "s1-r46-e02",
+              "timestampSec": 1057.0,
+              "playerId": "daniel",
+              "category": "spike",
+              "outcome": "in_play",
+              "errorDetail": null,
+              "isServeReceive": false,
+              "isHighlight": false,
+              "confidence": "high",
+              "note": "Middle attack spike over the net, dug by opponent in far left-center"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
