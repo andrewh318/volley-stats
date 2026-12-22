@@ -458,6 +458,12 @@ table.stat-table {
   border-color: #94a3b8;
 }
 
+.btn-copied {
+  background: var(--good-bg);
+  border-color: var(--good);
+  color: var(--good);
+}
+
 .filter-bar {
   display: flex;
   flex-wrap: wrap;

@@ -9,25 +9,76 @@ import { YoutubeModal } from './components/YoutubeModal';
 const data = rawData as unknown as DashboardData;
 
 type Route =
-  | { view: 'season' }
-  | { view: 'match'; matchId: string }
-  | { view: 'player'; playerId: string };
+  | { view: 'season'; eventId?: string; matchHint?: string }
+  | { view: 'match'; matchId: string; eventId?: string }
+  | { view: 'player'; playerId: string; eventId?: string; matchHint?: string };
 
 function parseHash(): Route {
-  const hash = window.location.hash.replace(/^#\/?/, '');
-  if (hash.startsWith('match/')) {
-    return { view: 'match', matchId: decodeURIComponent(hash.slice(6)) };
+  const raw = window.location.hash.replace(/^#\/?/, '');
+  const [pathPart, queryPart] = raw.split('?');
+  const params = new URLSearchParams(queryPart || '');
+  const eventId = params.get('event') || undefined;
+  const matchHint = params.get('match') || undefined;
+
+  if (pathPart.startsWith('match/')) {
+    return { view: 'match', matchId: decodeURIComponent(pathPart.slice(6)), eventId };
   }
-  if (hash.startsWith('player/')) {
-    return { view: 'player', playerId: decodeURIComponent(hash.slice(7)) };
+  if (pathPart.startsWith('player/')) {
+    return { view: 'player', playerId: decodeURIComponent(pathPart.slice(7)), eventId, matchHint };
   }
-  return { view: 'season' };
+  return { view: 'season', eventId, matchHint };
+}
+
+function baseHashForRoute(route: Route): string {
+  if (route.view === 'season') return '#/';
+  if (route.view === 'match') return `#/match/${encodeURIComponent(route.matchId)}`;
+  return `#/player/${encodeURIComponent(route.playerId)}`;
+}
+
+function setEventInHash(route: Route, ev: EnrichedEvent | null) {
+  const base = baseHashForRoute(route);
+  if (!ev) {
+    window.history.replaceState(null, '', base);
+    return;
+  }
+  const suffix =
+    route.view === 'player'
+      ? `?match=${encodeURIComponent(ev.matchId)}&event=${encodeURIComponent(ev.id)}`
+      : `?event=${encodeURIComponent(ev.id)}`;
+  window.history.replaceState(null, '', `${base}${suffix}`);
+}
+
+function resolveDeepLinkQueue(route: Route): { queue: EnrichedEvent[]; index: number } | null {
+  if (!route.eventId) return null;
+  let pool: EnrichedEvent[] = data.allEvents;
+  if (route.view === 'match') {
+    const m = data.matches.find((x) => x.matchId === route.matchId);
+    if (m) pool = m.events;
+  } else if (route.view === 'player') {
+    pool = data.allEvents.filter((e) => e.playerId === route.playerId);
+  }
+
+  const matchCheck = (e: EnrichedEvent) =>
+    e.id === route.eventId &&
+    (route.view === 'match'
+      ? e.matchId === route.matchId
+      : route.matchHint
+        ? e.matchId === route.matchHint
+        : true);
+
+  const found = pool.find(matchCheck) || data.allEvents.find((e) => e.id === route.eventId);
+  if (!found) return null;
+
+  const preferredPool = found.isHighlight ? pool.filter((e) => e.isHighlight) : pool;
+  const idx = preferredPool.findIndex((e) => e.id === found.id && e.matchId === found.matchId);
+  if (idx >= 0) return { queue: preferredPool, index: idx };
+
+  const fallbackIdx = pool.findIndex((e) => e.id === found.id && e.matchId === found.matchId);
+  return fallbackIdx >= 0 ? { queue: pool, index: fallbackIdx } : { queue: [found], index: 0 };
 }
 
 function navigate(route: Route) {
-  if (route.view === 'season') window.location.hash = '#/';
-  else if (route.view === 'match') window.location.hash = `#/match/${encodeURIComponent(route.matchId)}`;
-  else window.location.hash = `#/player/${encodeURIComponent(route.playerId)}`;
+  window.location.hash = baseHashForRoute(route);
   window.scrollTo({ top: 0, behavior: 'smooth' });
 }
 
@@ -99,13 +150,18 @@ function BreakdownCard({
 
 export function App() {
   const [route, setRoute] = useState<Route>(parseHash);
-  const [playerModal, setPlayerModal] = useState<{ queue: EnrichedEvent[]; index: number } | null>(null);
+  const [playerModal, setPlayerModal] = useState<{ queue: EnrichedEvent[]; index: number } | null>(() =>
+    resolveDeepLinkQueue(parseHash())
+  );
   const [selectedSetNum, setSelectedSetNum] = useState<number | 'all'>('all');
 
   useEffect(() => {
     const onHash = () => {
-      setRoute(parseHash());
+      const next = parseHash();
+      setRoute(next);
       setSelectedSetNum('all');
+      const deep = resolveDeepLinkQueue(next);
+      setPlayerModal(deep);
     };
     window.addEventListener('hashchange', onHash);
     return () => window.removeEventListener('hashchange', onHash);
@@ -128,7 +184,19 @@ export function App() {
 
   const openPlayer = (playerId: string) => navigate({ view: 'player', playerId });
   const openMatch = (matchId: string) => navigate({ view: 'match', matchId });
-  const openQueue = (queue: EnrichedEvent[], index: number) => setPlayerModal({ queue, index });
+  const openQueue = (queue: EnrichedEvent[], index: number) => {
+    setPlayerModal({ queue, index });
+    setEventInHash(route, queue[index] ?? null);
+  };
+  const selectModalIndex = (idx: number) => {
+    if (!playerModal) return;
+    setPlayerModal({ ...playerModal, index: idx });
+    setEventInHash(route, playerModal.queue[idx] ?? null);
+  };
+  const closeModal = () => {
+    setPlayerModal(null);
+    setEventInHash(route, null);
+  };
 
   return (
     <div>
@@ -486,8 +554,9 @@ export function App() {
         <YoutubeModal
           events={playerModal.queue}
           currentIndex={playerModal.index}
-          onSelectIndex={(idx) => setPlayerModal({ ...playerModal, index: idx })}
-          onClose={() => setPlayerModal(null)}
+          preferPlayerShareUrl={route.view === 'player'}
+          onSelectIndex={selectModalIndex}
+          onClose={closeModal}
         />
       )}
     </div>

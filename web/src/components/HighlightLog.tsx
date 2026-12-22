@@ -1,6 +1,7 @@
 import { useMemo, useState } from 'react';
-import { ExternalLink, Play, Sparkles } from 'lucide-react';
+import { Check, ExternalLink, Link2, Play, Sparkles } from 'lucide-react';
 import type { EnrichedEvent, PlayerInfo } from '../types';
+import { buildHighlightShareUrl, copyTextToClipboard } from '../share';
 
 interface Props {
   events: EnrichedEvent[];
@@ -48,6 +49,18 @@ export function HighlightLog({
   const [highlightsOnly, setHighlightsOnly] = useState(true);
   const [catFilter, setCatFilter] = useState<CategoryFilter>('all');
   const [playerFilter, setPlayerFilter] = useState<string>('all');
+  const [copiedKey, setCopiedKey] = useState<string | null>(null);
+
+  const handleCopy = async (ev: EnrichedEvent, rowKey: string) => {
+    const url = buildHighlightShareUrl(ev, hidePlayerFilter);
+    const ok = await copyTextToClipboard(url);
+    if (ok) {
+      setCopiedKey(rowKey);
+      window.setTimeout(() => {
+        setCopiedKey((prev) => (prev === rowKey ? null : prev));
+      }, 2000);
+    }
+  };
 
   const filtered = useMemo(() => {
     return events.filter((ev) => {
@@ -133,8 +146,10 @@ export function HighlightLog({
         <div className="highlight-list">
           {filtered.map((ev, idx) => {
             const badge = badgeForEvent(ev);
+            const rowKey = `${ev.id}-${ev.matchId}-${ev.setNumber}`;
+            const isCopied = copiedKey === rowKey;
             return (
-              <div className="highlight-row" key={ev.id + '-' + ev.matchId + '-' + ev.setNumber}>
+              <div className="highlight-row" key={rowKey}>
                 <div className="time-chip">{ev.timestampLabel}</div>
 
                 <div>
@@ -173,6 +188,14 @@ export function HighlightLog({
                 <div className="hl-actions">
                   <button className="btn-play" onClick={() => onPlayQueue(filtered, idx)}>
                     <Play size={12} /> Watch
+                  </button>
+                  <button
+                    className={`btn-yt ${isCopied ? 'btn-copied' : ''}`}
+                    onClick={() => handleCopy(ev, rowKey)}
+                    title="Copy shareable link to this highlight"
+                  >
+                    {isCopied ? <Check size={12} /> : <Link2 size={12} />}
+                    {isCopied ? 'Copied!' : 'Copy Link'}
                   </button>
                   <a className="btn-yt" href={ev.youtubeUrl} target="_blank" rel="noreferrer">
                     YouTube <ExternalLink size={12} />

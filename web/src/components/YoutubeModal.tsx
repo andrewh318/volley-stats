@@ -1,18 +1,42 @@
-import { ChevronLeft, ChevronRight, ExternalLink, X } from 'lucide-react';
+import { useEffect, useState } from 'react';
+import { Check, ChevronLeft, ChevronRight, ExternalLink, Link2, X } from 'lucide-react';
 import type { EnrichedEvent } from '../types';
+import { buildHighlightShareUrl, copyTextToClipboard } from '../share';
 
 interface Props {
   events: EnrichedEvent[];
   currentIndex: number;
+  preferPlayerShareUrl?: boolean;
   onSelectIndex: (idx: number) => void;
   onClose: () => void;
 }
 
-export function YoutubeModal({ events, currentIndex, onSelectIndex, onClose }: Props) {
+export function YoutubeModal({
+  events,
+  currentIndex,
+  preferPlayerShareUrl = false,
+  onSelectIndex,
+  onClose,
+}: Props) {
+  const [copied, setCopied] = useState(false);
   const ev = events[currentIndex];
+
+  useEffect(() => {
+    setCopied(false);
+  }, [ev?.id, ev?.matchId]);
+
   if (!ev) return null;
 
   const embedUrl = `https://www.youtube.com/embed/${ev.youtubeId}?start=${ev.startAtSec}&autoplay=1&rel=0`;
+
+  const handleCopy = async () => {
+    const url = buildHighlightShareUrl(ev, preferPlayerShareUrl);
+    const ok = await copyTextToClipboard(url);
+    if (ok) {
+      setCopied(true);
+      window.setTimeout(() => setCopied(false), 2000);
+    }
+  };
 
   return (
     <div className="modal-backdrop" onClick={onClose}>
@@ -44,7 +68,7 @@ export function YoutubeModal({ events, currentIndex, onSelectIndex, onClose }: P
         </div>
 
         <div className="modal-bottom">
-          <div style={{ fontSize: 13, color: '#cbd5e1', maxWidth: 460 }}>
+          <div style={{ fontSize: 13, color: '#cbd5e1', maxWidth: 420 }}>
             {ev.note || 'Jumping 3 seconds before contact for context.'}
           </div>
           <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap' }}>
@@ -64,6 +88,14 @@ export function YoutubeModal({ events, currentIndex, onSelectIndex, onClose }: P
               onClick={() => onSelectIndex(currentIndex + 1)}
             >
               Next <ChevronRight size={15} />
+            </button>
+            <button
+              className="modal-btn"
+              onClick={handleCopy}
+              style={copied ? { background: '#059669', borderColor: '#059669' } : undefined}
+            >
+              {copied ? <Check size={14} /> : <Link2 size={14} />}
+              {copied ? 'Copied!' : 'Copy Link'}
             </button>
             <a
               className="modal-btn"
