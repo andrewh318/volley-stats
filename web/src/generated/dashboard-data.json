@@ -56,35 +56,35 @@
         "acePct": 11.1
       },
       "passes": {
-        "attempts": 19,
+        "attempts": 20,
         "in": 16,
-        "good": 12,
-        "playable": 4,
-        "shanks": 3,
-        "inPct": 84.2,
-        "goodPct": 63.2
+        "good": 13,
+        "playable": 3,
+        "shanks": 4,
+        "inPct": 80.0,
+        "goodPct": 65.0
       },
       "serveReceive": {
-        "attempts": 10,
-        "in": 9,
+        "attempts": 9,
+        "in": 8,
         "good": 8,
-        "playable": 1,
+        "playable": 0,
         "shanks": 1,
-        "inPct": 90.0,
-        "goodPct": 80.0
+        "inPct": 88.9,
+        "goodPct": 88.9
       },
       "spikes": {
-        "attempts": 7,
-        "in": 7,
-        "inPlay": 7,
-        "out": 0,
-        "kills": 0,
-        "blocked": 0,
-        "inPct": 100.0,
-        "killPct": 0.0
+        "attempts": 12,
+        "in": 11,
+        "inPlay": 9,
+        "out": 1,
+        "kills": 2,
+        "blocked": 1,
+        "inPct": 91.7,
+        "killPct": 16.7
       },
-      "highlightsCount": 11,
-      "eventsCount": 35
+      "highlightsCount": 14,
+      "eventsCount": 41
     },
     {
       "playerId": "erica",
@@ -99,35 +99,35 @@
         "acePct": 0.0
       },
       "passes": {
-        "attempts": 22,
-        "in": 21,
-        "good": 15,
-        "playable": 6,
+        "attempts": 18,
+        "in": 17,
+        "good": 12,
+        "playable": 5,
         "shanks": 1,
-        "inPct": 95.5,
-        "goodPct": 68.2
+        "inPct": 94.4,
+        "goodPct": 66.7
       },
       "serveReceive": {
-        "attempts": 5,
-        "in": 5,
-        "good": 4,
+        "attempts": 4,
+        "in": 4,
+        "good": 3,
         "playable": 1,
         "shanks": 0,
         "inPct": 100.0,
-        "goodPct": 80.0
+        "goodPct": 75.0
       },
       "spikes": {
-        "attempts": 18,
-        "in": 11,
-        "inPlay": 6,
+        "attempts": 21,
+        "in": 14,
+        "inPlay": 8,
         "out": 7,
-        "kills": 5,
+        "kills": 6,
         "blocked": 2,
-        "inPct": 61.1,
-        "killPct": 27.8
+        "inPct": 66.7,
+        "killPct": 28.6
       },
-      "highlightsCount": 14,
-      "eventsCount": 48
+      "highlightsCount": 13,
+      "eventsCount": 47
     },
     {
       "playerId": "daniel",
@@ -142,35 +142,35 @@
         "acePct": 9.1
       },
       "passes": {
-        "attempts": 25,
+        "attempts": 24,
         "in": 22,
         "good": 16,
         "playable": 6,
-        "shanks": 3,
-        "inPct": 88.0,
-        "goodPct": 64.0
+        "shanks": 2,
+        "inPct": 91.7,
+        "goodPct": 66.7
       },
       "serveReceive": {
-        "attempts": 12,
-        "in": 11,
-        "good": 7,
+        "attempts": 11,
+        "in": 10,
+        "good": 6,
         "playable": 4,
         "shanks": 1,
-        "inPct": 91.7,
-        "goodPct": 58.3
+        "inPct": 90.9,
+        "goodPct": 54.5
       },
       "spikes": {
-        "attempts": 19,
-        "in": 16,
-        "inPlay": 12,
-        "out": 3,
-        "kills": 4,
-        "blocked": 1,
-        "inPct": 84.2,
-        "killPct": 21.1
+        "attempts": 14,
+        "in": 12,
+        "inPlay": 10,
+        "out": 2,
+        "kills": 2,
+        "blocked": 0,
+        "inPct": 85.7,
+        "killPct": 14.3
       },
-      "highlightsCount": 14,
-      "eventsCount": 56
+      "highlightsCount": 11,
+      "eventsCount": 50
     },
     {
       "playerId": "jenny",
@@ -185,35 +185,35 @@
         "acePct": 14.3
       },
       "passes": {
-        "attempts": 19,
-        "in": 15,
-        "good": 9,
-        "playable": 6,
+        "attempts": 22,
+        "in": 18,
+        "good": 11,
+        "playable": 7,
         "shanks": 4,
-        "inPct": 78.9,
-        "goodPct": 47.4
+        "inPct": 81.8,
+        "goodPct": 50.0
       },
       "serveReceive": {
-        "attempts": 10,
-        "in": 8,
-        "good": 3,
-        "playable": 5,
+        "attempts": 12,
+        "in": 10,
+        "good": 4,
+        "playable": 6,
         "shanks": 2,
-        "inPct": 80.0,
-        "goodPct": 30.0
+        "inPct": 83.3,
+        "goodPct": 33.3
       },
       "spikes": {
-        "attempts": 10,
-        "in": 8,
-        "inPlay": 4,
+        "attempts": 9,
+        "in": 7,
+        "inPlay": 3,
         "out": 2,
         "kills": 4,
         "blocked": 1,
-        "inPct": 80.0,
-        "killPct": 40.0
+        "inPct": 77.8,
+        "killPct": 44.4
       },
-      "highlightsCount": 10,
-      "eventsCount": 36
+      "highlightsCount": 11,
+      "eventsCount": 38
     },
     {
       "playerId": "blair",
@@ -246,17 +246,17 @@
         "goodPct": 0.0
       },
       "spikes": {
-        "attempts": 7,
-        "in": 7,
-        "inPlay": 4,
+        "attempts": 6,
+        "in": 6,
+        "inPlay": 3,
         "out": 0,
         "kills": 3,
         "blocked": 0,
         "inPct": 100.0,
-        "killPct": 42.9
+        "killPct": 50.0
       },
       "highlightsCount": 7,
-      "eventsCount": 39
+      "eventsCount": 38
     },
     {
       "playerId": "kevin",
@@ -271,32 +271,32 @@
         "acePct": 0.0
       },
       "passes": {
-        "attempts": 21,
-        "in": 17,
-        "good": 14,
-        "playable": 3,
-        "shanks": 4,
-        "inPct": 81.0,
-        "goodPct": 66.7
-      },
-      "serveReceive": {
-        "attempts": 11,
-        "in": 8,
-        "good": 7,
-        "playable": 1,
-        "shanks": 3,
-        "inPct": 72.7,
-        "goodPct": 63.6
-      },
-      "spikes": {
         "attempts": 22,
         "in": 18,
+        "good": 14,
+        "playable": 4,
+        "shanks": 4,
+        "inPct": 81.8,
+        "goodPct": 63.6
+      },
+      "serveReceive": {
+        "attempts": 12,
+        "in": 9,
+        "good": 8,
+        "playable": 1,
+        "shanks": 3,
+        "inPct": 75.0,
+        "goodPct": 66.7
+      },
+      "spikes": {
+        "attempts": 21,
+        "in": 17,
         "inPlay": 3,
         "out": 4,
-        "kills": 15,
+        "kills": 14,
         "blocked": 1,
-        "inPct": 81.8,
-        "killPct": 68.2
+        "inPct": 81.0,
+        "killPct": 66.7
       },
       "highlightsCount": 24,
       "eventsCount": 50
@@ -623,7 +623,7 @@
                 {
                   "id": "s1-r08-e01",
                   "timestampSec": 151.0,
-                  "playerId": "erica",
+                  "playerId": "jenny",
                   "category": "pass",
                   "outcome": "good",
                   "errorDetail": null,
@@ -842,7 +842,7 @@
                 {
                   "id": "s1-r11-e04",
                   "timestampSec": 249.0,
-                  "playerId": "blair",
+                  "playerId": "selina",
                   "category": "spike",
                   "outcome": "in_play",
                   "errorDetail": null,
@@ -1187,14 +1187,14 @@
                 {
                   "id": "s1-r20-e03",
                   "timestampSec": 451.0,
-                  "playerId": "daniel",
+                  "playerId": "erica",
                   "category": "spike",
                   "outcome": "in_play",
                   "errorDetail": null,
                   "isServeReceive": false,
                   "isHighlight": false,
                   "confidence": "high",
-                  "note": "Middle-left attack hit over the net, dug high by opponents"
+                  "note": "Left-side jump attack hit over the net, dug high by opponents"
                 },
                 {
                   "id": "s1-r20-e04",
@@ -1223,14 +1223,14 @@
                 {
                   "id": "s1-r20-e06",
                   "timestampSec": 463.0,
-                  "playerId": "kevin",
+                  "playerId": "jenny",
                   "category": "pass",
                   "outcome": "good",
                   "errorDetail": null,
                   "isServeReceive": false,
                   "isHighlight": false,
                   "confidence": "high",
-                  "note": "Controlled free-ball pass from center-back to setter Blair"
+                  "note": "Controlled free-ball pass from center-left to setter Blair"
                 },
                 {
                   "id": "s1-r20-e07",
@@ -1420,19 +1420,19 @@
                 {
                   "id": "s1-r26-e02",
                   "timestampSec": 584.0,
-                  "playerId": "erica",
+                  "playerId": "kevin",
                   "category": "pass",
                   "outcome": "playable",
                   "errorDetail": null,
                   "isServeReceive": false,
                   "isHighlight": false,
-                  "confidence": "medium",
+                  "confidence": "high",
                   "note": "Forearm pass on the left side off opponent return; Blair sprints across to left-center to set outside"
                 },
                 {
                   "id": "s1-r26-e03",
                   "timestampSec": 588.0,
-                  "playerId": "jenny",
+                  "playerId": "erica",
                   "category": "spike",
                   "outcome": "kill",
                   "errorDetail": null,
@@ -1502,7 +1502,7 @@
                 {
                   "id": "s1-r28-e02",
                   "timestampSec": 633.0,
-                  "playerId": "erica",
+                  "playerId": "jenny",
                   "category": "pass",
                   "outcome": "good",
                   "errorDetail": null,
@@ -1596,7 +1596,7 @@
                 {
                   "id": "s1-r30-e03",
                   "timestampSec": 680.0,
-                  "playerId": "jenny",
+                  "playerId": "erica",
                   "category": "spike",
                   "outcome": "in_play",
                   "errorDetail": null,
@@ -1661,7 +1661,7 @@
                 {
                   "id": "s1-r31-e02",
                   "timestampSec": 708.0,
-                  "playerId": "daniel",
+                  "playerId": "selina",
                   "category": "spike",
                   "outcome": "in_play",
                   "errorDetail": null,
@@ -1849,7 +1849,7 @@
                 {
                   "id": "s1-r35-e01",
                   "timestampSec": 804.0,
-                  "playerId": "selina",
+                  "playerId": "jenny",
                   "category": "pass",
                   "outcome": "playable",
                   "errorDetail": null,
@@ -2095,14 +2095,14 @@
                 {
                   "id": "s1-r41-e02",
                   "timestampSec": 945.0,
-                  "playerId": "kevin",
+                  "playerId": "jenny",
                   "category": "spike",
                   "outcome": "kill",
                   "errorDetail": null,
                   "isServeReceive": false,
                   "isHighlight": true,
                   "confidence": "high",
-                  "note": "Outside left-pin spike kill off Blair's set; opponent dives unsuccessfully"
+                  "note": "Middle-left jump attack/tip kill off Blair's set; opponent dives unsuccessfully in center of far court"
                 }
               ]
             },
@@ -2271,7 +2271,7 @@
                 {
                   "id": "s1-r45-e03",
                   "timestampSec": 1037.0,
-                  "playerId": "jenny",
+                  "playerId": "selina",
                   "category": "pass",
                   "outcome": "good",
                   "errorDetail": null,
@@ -2352,33 +2352,33 @@
               "passes": {
                 "attempts": 12,
                 "in": 11,
-                "good": 7,
-                "playable": 4,
+                "good": 8,
+                "playable": 3,
                 "shanks": 1,
                 "inPct": 91.7,
-                "goodPct": 58.3
+                "goodPct": 66.7
               },
               "serveReceive": {
-                "attempts": 5,
-                "in": 5,
+                "attempts": 4,
+                "in": 4,
                 "good": 4,
-                "playable": 1,
+                "playable": 0,
                 "shanks": 0,
                 "inPct": 100.0,
-                "goodPct": 80.0
+                "goodPct": 100.0
               },
               "spikes": {
-                "attempts": 0,
-                "in": 0,
-                "inPlay": 0,
+                "attempts": 2,
+                "in": 2,
+                "inPlay": 2,
                 "out": 0,
                 "kills": 0,
                 "blocked": 0,
-                "inPct": null,
-                "killPct": null
+                "inPct": 100.0,
+                "killPct": 0.0
               },
-              "highlightsCount": 6,
-              "eventsCount": 14
+              "highlightsCount": 7,
+              "eventsCount": 16
             },
             {
               "playerId": "erica",
@@ -2393,34 +2393,34 @@
                 "acePct": 0.0
               },
               "passes": {
-                "attempts": 9,
-                "in": 9,
-                "good": 7,
-                "playable": 2,
+                "attempts": 6,
+                "in": 6,
+                "good": 5,
+                "playable": 1,
                 "shanks": 0,
                 "inPct": 100.0,
-                "goodPct": 77.8
+                "goodPct": 83.3
               },
               "serveReceive": {
-                "attempts": 2,
-                "in": 2,
-                "good": 2,
+                "attempts": 1,
+                "in": 1,
+                "good": 1,
                 "playable": 0,
                 "shanks": 0,
                 "inPct": 100.0,
                 "goodPct": 100.0
               },
               "spikes": {
-                "attempts": 6,
-                "in": 2,
-                "inPlay": 2,
+                "attempts": 9,
+                "in": 5,
+                "inPlay": 4,
                 "out": 4,
-                "kills": 0,
+                "kills": 1,
                 "blocked": 0,
-                "inPct": 33.3,
-                "killPct": 0.0
+                "inPct": 55.6,
+                "killPct": 11.1
               },
-              "highlightsCount": 5,
+              "highlightsCount": 4,
               "eventsCount": 18
             },
             {
@@ -2454,17 +2454,17 @@
                 "goodPct": 33.3
               },
               "spikes": {
-                "attempts": 8,
-                "in": 7,
-                "inPlay": 6,
+                "attempts": 6,
+                "in": 5,
+                "inPlay": 4,
                 "out": 1,
                 "kills": 1,
                 "blocked": 0,
-                "inPct": 87.5,
-                "killPct": 12.5
+                "inPct": 83.3,
+                "killPct": 16.7
               },
               "highlightsCount": 4,
-              "eventsCount": 23
+              "eventsCount": 21
             },
             {
               "playerId": "jenny",
@@ -2479,35 +2479,35 @@
                 "acePct": 25.0
               },
               "passes": {
-                "attempts": 6,
-                "in": 5,
-                "good": 3,
-                "playable": 2,
+                "attempts": 9,
+                "in": 8,
+                "good": 5,
+                "playable": 3,
                 "shanks": 1,
-                "inPct": 83.3,
-                "goodPct": 50.0
+                "inPct": 88.9,
+                "goodPct": 55.6
               },
               "serveReceive": {
-                "attempts": 3,
-                "in": 2,
-                "good": 1,
-                "playable": 1,
+                "attempts": 5,
+                "in": 4,
+                "good": 2,
+                "playable": 2,
                 "shanks": 1,
-                "inPct": 66.7,
-                "goodPct": 33.3
+                "inPct": 80.0,
+                "goodPct": 40.0
               },
               "spikes": {
-                "attempts": 5,
-                "in": 5,
-                "inPlay": 3,
+                "attempts": 4,
+                "in": 4,
+                "inPlay": 2,
                 "out": 0,
                 "kills": 2,
                 "blocked": 0,
                 "inPct": 100.0,
-                "killPct": 40.0
+                "killPct": 50.0
               },
-              "highlightsCount": 5,
-              "eventsCount": 15
+              "highlightsCount": 6,
+              "eventsCount": 17
             },
             {
               "playerId": "blair",
@@ -2540,17 +2540,17 @@
                 "goodPct": 0.0
               },
               "spikes": {
-                "attempts": 3,
-                "in": 3,
-                "inPlay": 1,
+                "attempts": 2,
+                "in": 2,
+                "inPlay": 0,
                 "out": 0,
                 "kills": 2,
                 "blocked": 0,
                 "inPct": 100.0,
-                "killPct": 66.7
+                "killPct": 100.0
               },
               "highlightsCount": 4,
-              "eventsCount": 17
+              "eventsCount": 16
             },
             {
               "playerId": "kevin",
@@ -2567,11 +2567,11 @@
               "passes": {
                 "attempts": 4,
                 "in": 3,
-                "good": 3,
-                "playable": 0,
+                "good": 2,
+                "playable": 1,
                 "shanks": 1,
                 "inPct": 75.0,
-                "goodPct": 75.0
+                "goodPct": 50.0
               },
               "serveReceive": {
                 "attempts": 2,
@@ -2583,17 +2583,17 @@
                 "goodPct": 50.0
               },
               "spikes": {
-                "attempts": 9,
-                "in": 8,
+                "attempts": 8,
+                "in": 7,
                 "inPlay": 0,
                 "out": 1,
-                "kills": 8,
+                "kills": 7,
                 "blocked": 0,
-                "inPct": 88.9,
-                "killPct": 88.9
+                "inPct": 87.5,
+                "killPct": 87.5
               },
-              "highlightsCount": 9,
-              "eventsCount": 15
+              "highlightsCount": 8,
+              "eventsCount": 14
             }
           ],
           "events": [
@@ -2964,7 +2964,7 @@
             {
               "id": "s1-r08-e01",
               "timestampSec": 151.0,
-              "playerId": "erica",
+              "playerId": "jenny",
               "category": "pass",
               "outcome": "good",
               "errorDetail": null,
@@ -2972,7 +2972,7 @@
               "isHighlight": true,
               "confidence": "high",
               "note": "Clean serve receive to middle-right setting up Kevin's kill",
-              "playerName": "Erica",
+              "playerName": "Jenny",
               "matchId": "2026-12-07-bye-week-vs-no17",
               "matchTitle": "BYE WEEK vs No 17 is Still Single Lol",
               "matchDate": "2026-12-07",
@@ -3356,7 +3356,7 @@
             {
               "id": "s1-r11-e04",
               "timestampSec": 249.0,
-              "playerId": "blair",
+              "playerId": "selina",
               "category": "spike",
               "outcome": "in_play",
               "errorDetail": null,
@@ -3364,7 +3364,7 @@
               "isHighlight": false,
               "confidence": "high",
               "note": "Right-side standing attack/roll shot dug and kept in play by opponent",
-              "playerName": "Blair",
+              "playerName": "Selina",
               "matchId": "2026-12-07-bye-week-vs-no17",
               "matchTitle": "BYE WEEK vs No 17 is Still Single Lol",
               "matchDate": "2026-12-07",
@@ -3804,15 +3804,15 @@
             {
               "id": "s1-r20-e03",
               "timestampSec": 451.0,
-              "playerId": "daniel",
+              "playerId": "erica",
               "category": "spike",
               "outcome": "in_play",
               "errorDetail": null,
               "isServeReceive": false,
               "isHighlight": false,
               "confidence": "high",
-              "note": "Middle-left attack hit over the net, dug high by opponents",
-              "playerName": "Daniel",
+              "note": "Left-side jump attack hit over the net, dug high by opponents",
+              "playerName": "Erica",
               "matchId": "2026-12-07-bye-week-vs-no17",
               "matchTitle": "BYE WEEK vs No 17 is Still Single Lol",
               "matchDate": "2026-12-07",
@@ -3888,15 +3888,15 @@
             {
               "id": "s1-r20-e06",
               "timestampSec": 463.0,
-              "playerId": "kevin",
+              "playerId": "jenny",
               "category": "pass",
               "outcome": "good",
               "errorDetail": null,
               "isServeReceive": false,
               "isHighlight": false,
               "confidence": "high",
-              "note": "Controlled free-ball pass from center-back to setter Blair",
-              "playerName": "Kevin",
+              "note": "Controlled free-ball pass from center-left to setter Blair",
+              "playerName": "Jenny",
               "matchId": "2026-12-07-bye-week-vs-no17",
               "matchTitle": "BYE WEEK vs No 17 is Still Single Lol",
               "matchDate": "2026-12-07",
@@ -4112,15 +4112,15 @@
             {
               "id": "s1-r26-e02",
               "timestampSec": 584.0,
-              "playerId": "erica",
+              "playerId": "kevin",
               "category": "pass",
               "outcome": "playable",
               "errorDetail": null,
               "isServeReceive": false,
               "isHighlight": false,
-              "confidence": "medium",
+              "confidence": "high",
               "note": "Forearm pass on the left side off opponent return; Blair sprints across to left-center to set outside",
-              "playerName": "Erica",
+              "playerName": "Kevin",
               "matchId": "2026-12-07-bye-week-vs-no17",
               "matchTitle": "BYE WEEK vs No 17 is Still Single Lol",
               "matchDate": "2026-12-07",
@@ -4140,7 +4140,7 @@
             {
               "id": "s1-r26-e03",
               "timestampSec": 588.0,
-              "playerId": "jenny",
+              "playerId": "erica",
               "category": "spike",
               "outcome": "kill",
               "errorDetail": null,
@@ -4148,7 +4148,7 @@
               "isHighlight": true,
               "confidence": "high",
               "note": "Left-pin attack hit over the net that scores directly on the far court",
-              "playerName": "Jenny",
+              "playerName": "Erica",
               "matchId": "2026-12-07-bye-week-vs-no17",
               "matchTitle": "BYE WEEK vs No 17 is Still Single Lol",
               "matchDate": "2026-12-07",
@@ -4224,7 +4224,7 @@
             {
               "id": "s1-r28-e02",
               "timestampSec": 633.0,
-              "playerId": "erica",
+              "playerId": "jenny",
               "category": "pass",
               "outcome": "good",
               "errorDetail": null,
@@ -4232,7 +4232,7 @@
               "isHighlight": true,
               "confidence": "high",
               "note": "Clean defensive dig on the left side directly to setter Blair",
-              "playerName": "Erica",
+              "playerName": "Jenny",
               "matchId": "2026-12-07-bye-week-vs-no17",
               "matchTitle": "BYE WEEK vs No 17 is Still Single Lol",
               "matchDate": "2026-12-07",
@@ -4364,7 +4364,7 @@
             {
               "id": "s1-r30-e03",
               "timestampSec": 680.0,
-              "playerId": "jenny",
+              "playerId": "erica",
               "category": "spike",
               "outcome": "in_play",
               "errorDetail": null,
@@ -4372,7 +4372,7 @@
               "isHighlight": false,
               "confidence": "high",
               "note": "Left-side attack over the net dug by opponent",
-              "playerName": "Jenny",
+              "playerName": "Erica",
               "matchId": "2026-12-07-bye-week-vs-no17",
               "matchTitle": "BYE WEEK vs No 17 is Still Single Lol",
               "matchDate": "2026-12-07",
@@ -4476,7 +4476,7 @@
             {
               "id": "s1-r31-e02",
               "timestampSec": 708.0,
-              "playerId": "daniel",
+              "playerId": "selina",
               "category": "spike",
               "outcome": "in_play",
               "errorDetail": null,
@@ -4484,7 +4484,7 @@
               "isHighlight": false,
               "confidence": "high",
               "note": "Left-pin jump spike over the net dug by opponent",
-              "playerName": "Daniel",
+              "playerName": "Selina",
               "matchId": "2026-12-07-bye-week-vs-no17",
               "matchTitle": "BYE WEEK vs No 17 is Still Single Lol",
               "matchDate": "2026-12-07",
@@ -4756,7 +4756,7 @@
             {
               "id": "s1-r35-e01",
               "timestampSec": 804.0,
-              "playerId": "selina",
+              "playerId": "jenny",
               "category": "pass",
               "outcome": "playable",
               "errorDetail": null,
@@ -4764,7 +4764,7 @@
               "isHighlight": false,
               "confidence": "high",
               "note": "Serve-receive pass off-target toward right sideline, forcing Blair to push a high free ball over",
-              "playerName": "Selina",
+              "playerName": "Jenny",
               "matchId": "2026-12-07-bye-week-vs-no17",
               "matchTitle": "BYE WEEK vs No 17 is Still Single Lol",
               "matchDate": "2026-12-07",
@@ -5092,15 +5092,15 @@
             {
               "id": "s1-r41-e02",
               "timestampSec": 945.0,
-              "playerId": "kevin",
+              "playerId": "jenny",
               "category": "spike",
               "outcome": "kill",
               "errorDetail": null,
               "isServeReceive": false,
               "isHighlight": true,
               "confidence": "high",
-              "note": "Outside left-pin spike kill off Blair's set; opponent dives unsuccessfully",
-              "playerName": "Kevin",
+              "note": "Middle-left jump attack/tip kill off Blair's set; opponent dives unsuccessfully in center of far court",
+              "playerName": "Jenny",
               "matchId": "2026-12-07-bye-week-vs-no17",
               "matchTitle": "BYE WEEK vs No 17 is Still Single Lol",
               "matchDate": "2026-12-07",
@@ -5344,7 +5344,7 @@
             {
               "id": "s1-r45-e03",
               "timestampSec": 1037.0,
-              "playerId": "jenny",
+              "playerId": "selina",
               "category": "pass",
               "outcome": "good",
               "errorDetail": null,
@@ -5352,7 +5352,7 @@
               "isHighlight": true,
               "confidence": "high",
               "note": "Low crouched pass/dig on right-mid off opponent free-ball return, cleanly to setter Blair",
-              "playerName": "Jenny",
+              "playerName": "Selina",
               "matchId": "2026-12-07-bye-week-vs-no17",
               "matchTitle": "BYE WEEK vs No 17 is Still Single Lol",
               "matchDate": "2026-12-07",
@@ -5697,7 +5697,7 @@
                 {
                   "id": "s2-r05-e02",
                   "timestampSec": 123.3,
-                  "playerId": "daniel",
+                  "playerId": "selina",
                   "category": "spike",
                   "outcome": "kill",
                   "errorDetail": null,
@@ -5897,14 +5897,14 @@
                 {
                   "id": "s2-r09-e02",
                   "timestampSec": 224.5,
-                  "playerId": "daniel",
+                  "playerId": "selina",
                   "category": "spike",
                   "outcome": "error",
                   "errorDetail": "blocked",
                   "isServeReceive": false,
                   "isHighlight": false,
                   "confidence": "high",
-                  "note": "Front-center/right jump spike stuff-blocked straight back onto our court"
+                  "note": "Right-pin jump attack/push stuff-blocked straight back onto our court"
                 }
               ]
             },
@@ -6424,14 +6424,14 @@
                 {
                   "id": "s2-r21-e03",
                   "timestampSec": 485.0,
-                  "playerId": "daniel",
+                  "playerId": "selina",
                   "category": "pass",
                   "outcome": "shank",
                   "errorDetail": null,
                   "isServeReceive": false,
                   "isHighlight": false,
                   "confidence": "high",
-                  "note": "Lunges forward-right to dig opponent's high shot in center-left seam with Selina, shanking ball off arms to floor"
+                  "note": "Reaches left with outstretched left arm to stab at opponent's high shot in center-left seam, shanking it wide left past Daniel"
                 }
               ]
             },
@@ -6711,7 +6711,7 @@
                 {
                   "id": "s2-r28-e05",
                   "timestampSec": 627.0,
-                  "playerId": "daniel",
+                  "playerId": "jenny",
                   "category": "pass",
                   "outcome": "good",
                   "errorDetail": null,
@@ -6723,7 +6723,7 @@
                 {
                   "id": "s2-r28-e06",
                   "timestampSec": 630.5,
-                  "playerId": "daniel",
+                  "playerId": "selina",
                   "category": "spike",
                   "outcome": "kill",
                   "errorDetail": null,
@@ -6935,7 +6935,7 @@
                 {
                   "id": "s2-r32-e03",
                   "timestampSec": 733.5,
-                  "playerId": "jenny",
+                  "playerId": "daniel",
                   "category": "pass",
                   "outcome": "good",
                   "errorDetail": null,
@@ -7691,13 +7691,13 @@
                 "acePct": 0.0
               },
               "passes": {
-                "attempts": 5,
+                "attempts": 6,
                 "in": 3,
                 "good": 3,
                 "playable": 0,
-                "shanks": 2,
-                "inPct": 60.0,
-                "goodPct": 60.0
+                "shanks": 3,
+                "inPct": 50.0,
+                "goodPct": 50.0
               },
               "serveReceive": {
                 "attempts": 4,
@@ -7709,17 +7709,17 @@
                 "goodPct": 75.0
               },
               "spikes": {
-                "attempts": 5,
-                "in": 5,
+                "attempts": 8,
+                "in": 7,
                 "inPlay": 5,
-                "out": 0,
-                "kills": 0,
-                "blocked": 0,
-                "inPct": 100.0,
-                "killPct": 0.0
+                "out": 1,
+                "kills": 2,
+                "blocked": 1,
+                "inPct": 87.5,
+                "killPct": 25.0
               },
-              "highlightsCount": 3,
-              "eventsCount": 12
+              "highlightsCount": 5,
+              "eventsCount": 16
             },
             {
               "playerId": "erica",
@@ -7777,13 +7777,13 @@
                 "acePct": 20.0
               },
               "passes": {
-                "attempts": 10,
+                "attempts": 9,
                 "in": 9,
                 "good": 6,
                 "playable": 3,
-                "shanks": 1,
-                "inPct": 90.0,
-                "goodPct": 60.0
+                "shanks": 0,
+                "inPct": 100.0,
+                "goodPct": 66.7
               },
               "serveReceive": {
                 "attempts": 3,
@@ -7795,17 +7795,17 @@
                 "goodPct": 66.7
               },
               "spikes": {
-                "attempts": 9,
-                "in": 7,
+                "attempts": 6,
+                "in": 5,
                 "inPlay": 4,
-                "out": 2,
-                "kills": 3,
-                "blocked": 1,
-                "inPct": 77.8,
-                "killPct": 33.3
+                "out": 1,
+                "kills": 1,
+                "blocked": 0,
+                "inPct": 83.3,
+                "killPct": 16.7
               },
-              "highlightsCount": 6,
-              "eventsCount": 24
+              "highlightsCount": 4,
+              "eventsCount": 20
             },
             {
               "playerId": "jenny",
@@ -8277,7 +8277,7 @@
             {
               "id": "s2-r05-e02",
               "timestampSec": 123.3,
-              "playerId": "daniel",
+              "playerId": "selina",
               "category": "spike",
               "outcome": "kill",
               "errorDetail": null,
@@ -8285,7 +8285,7 @@
               "isHighlight": true,
               "confidence": "high",
               "note": "Left-pin jump spike kill cross-court",
-              "playerName": "Daniel",
+              "playerName": "Selina",
               "matchId": "2026-12-07-bye-week-vs-no17",
               "matchTitle": "BYE WEEK vs No 17 is Still Single Lol",
               "matchDate": "2026-12-07",
@@ -8585,15 +8585,15 @@
             {
               "id": "s2-r09-e02",
               "timestampSec": 224.5,
-              "playerId": "daniel",
+              "playerId": "selina",
               "category": "spike",
               "outcome": "error",
               "errorDetail": "blocked",
               "isServeReceive": false,
               "isHighlight": false,
               "confidence": "high",
-              "note": "Front-center/right jump spike stuff-blocked straight back onto our court",
-              "playerName": "Daniel",
+              "note": "Right-pin jump attack/push stuff-blocked straight back onto our court",
+              "playerName": "Selina",
               "matchId": "2026-12-07-bye-week-vs-no17",
               "matchTitle": "BYE WEEK vs No 17 is Still Single Lol",
               "matchDate": "2026-12-07",
@@ -9341,15 +9341,15 @@
             {
               "id": "s2-r21-e03",
               "timestampSec": 485.0,
-              "playerId": "daniel",
+              "playerId": "selina",
               "category": "pass",
               "outcome": "shank",
               "errorDetail": null,
               "isServeReceive": false,
               "isHighlight": false,
               "confidence": "high",
-              "note": "Lunges forward-right to dig opponent's high shot in center-left seam with Selina, shanking ball off arms to floor",
-              "playerName": "Daniel",
+              "note": "Reaches left with outstretched left arm to stab at opponent's high shot in center-left seam, shanking it wide left past Daniel",
+              "playerName": "Selina",
               "matchId": "2026-12-07-bye-week-vs-no17",
               "matchTitle": "BYE WEEK vs No 17 is Still Single Lol",
               "matchDate": "2026-12-07",
@@ -9733,7 +9733,7 @@
             {
               "id": "s2-r28-e05",
               "timestampSec": 627.0,
-              "playerId": "daniel",
+              "playerId": "jenny",
               "category": "pass",
               "outcome": "good",
               "errorDetail": null,
@@ -9741,7 +9741,7 @@
               "isHighlight": false,
               "confidence": "high",
               "note": "Controlled overhead pass near front-middle off opponent return straight to setter Blair",
-              "playerName": "Daniel",
+              "playerName": "Jenny",
               "matchId": "2026-12-07-bye-week-vs-no17",
               "matchTitle": "BYE WEEK vs No 17 is Still Single Lol",
               "matchDate": "2026-12-07",
@@ -9761,7 +9761,7 @@
             {
               "id": "s2-r28-e06",
               "timestampSec": 630.5,
-              "playerId": "daniel",
+              "playerId": "selina",
               "category": "spike",
               "outcome": "kill",
               "errorDetail": null,
@@ -9769,7 +9769,7 @@
               "isHighlight": true,
               "confidence": "high",
               "note": "Hard left-side jump spike kill off Blair's set to end the long rally",
-              "playerName": "Daniel",
+              "playerName": "Selina",
               "matchId": "2026-12-07-bye-week-vs-no17",
               "matchTitle": "BYE WEEK vs No 17 is Still Single Lol",
               "matchDate": "2026-12-07",
@@ -10097,7 +10097,7 @@
             {
               "id": "s2-r32-e03",
               "timestampSec": 733.5,
-              "playerId": "jenny",
+              "playerId": "daniel",
               "category": "pass",
               "outcome": "good",
               "errorDetail": null,
@@ -10105,7 +10105,7 @@
               "isHighlight": false,
               "confidence": "high",
               "note": "Clean forearm free-ball pass directly to setter Blair at the net",
-              "playerName": "Jenny",
+              "playerName": "Daniel",
               "matchId": "2026-12-07-bye-week-vs-no17",
               "matchTitle": "BYE WEEK vs No 17 is Still Single Lol",
               "matchDate": "2026-12-07",
@@ -11501,7 +11501,7 @@
                 {
                   "id": "s3-r05-e02",
                   "timestampSec": 100.5,
-                  "playerId": "erica",
+                  "playerId": "daniel",
                   "category": "pass",
                   "outcome": "good",
                   "errorDetail": null,
@@ -11602,7 +11602,7 @@
                 {
                   "id": "s3-r06-e01",
                   "timestampSec": 146.5,
-                  "playerId": "daniel",
+                  "playerId": "kevin",
                   "category": "pass",
                   "outcome": "good",
                   "errorDetail": null,
@@ -12129,13 +12129,13 @@
                 "acePct": 0.0
               },
               "passes": {
-                "attempts": 4,
-                "in": 4,
-                "good": 1,
+                "attempts": 3,
+                "in": 3,
+                "good": 0,
                 "playable": 3,
                 "shanks": 0,
                 "inPct": 100.0,
-                "goodPct": 25.0
+                "goodPct": 0.0
               },
               "serveReceive": {
                 "attempts": 1,
@@ -12157,7 +12157,7 @@
                 "killPct": null
               },
               "highlightsCount": 0,
-              "eventsCount": 5
+              "eventsCount": 4
             },
             {
               "playerId": "daniel",
@@ -12181,9 +12181,9 @@
                 "goodPct": 80.0
               },
               "serveReceive": {
-                "attempts": 3,
-                "in": 3,
-                "good": 3,
+                "attempts": 2,
+                "in": 2,
+                "good": 2,
                 "playable": 0,
                 "shanks": 0,
                 "inPct": 100.0,
@@ -12199,7 +12199,7 @@
                 "inPct": 100.0,
                 "killPct": 0.0
               },
-              "highlightsCount": 4,
+              "highlightsCount": 3,
               "eventsCount": 9
             },
             {
@@ -12301,22 +12301,22 @@
                 "acePct": null
               },
               "passes": {
-                "attempts": 4,
-                "in": 2,
-                "good": 1,
+                "attempts": 5,
+                "in": 3,
+                "good": 2,
                 "playable": 1,
                 "shanks": 2,
-                "inPct": 50.0,
-                "goodPct": 25.0
+                "inPct": 60.0,
+                "goodPct": 40.0
               },
               "serveReceive": {
-                "attempts": 2,
-                "in": 1,
-                "good": 1,
+                "attempts": 3,
+                "in": 2,
+                "good": 2,
                 "playable": 0,
                 "shanks": 1,
-                "inPct": 50.0,
-                "goodPct": 50.0
+                "inPct": 66.7,
+                "goodPct": 66.7
               },
               "spikes": {
                 "attempts": 5,
@@ -12328,8 +12328,8 @@
                 "inPct": 60.0,
                 "killPct": 40.0
               },
-              "highlightsCount": 3,
-              "eventsCount": 9
+              "highlightsCount": 4,
+              "eventsCount": 10
             }
           ],
           "events": [
@@ -12644,7 +12644,7 @@
             {
               "id": "s3-r05-e02",
               "timestampSec": 100.5,
-              "playerId": "erica",
+              "playerId": "daniel",
               "category": "pass",
               "outcome": "good",
               "errorDetail": null,
@@ -12652,7 +12652,7 @@
               "isHighlight": false,
               "confidence": "high",
               "note": "Clean free-ball pass off opponent overpass directly to Jenny at front-center",
-              "playerName": "Erica",
+              "playerName": "Daniel",
               "matchId": "2026-12-07-bye-week-vs-no17",
               "matchTitle": "BYE WEEK vs No 17 is Still Single Lol",
               "matchDate": "2026-12-07",
@@ -12840,7 +12840,7 @@
             {
               "id": "s3-r06-e01",
               "timestampSec": 146.5,
-              "playerId": "daniel",
+              "playerId": "kevin",
               "category": "pass",
               "outcome": "good",
               "errorDetail": null,
@@ -12848,7 +12848,7 @@
               "isHighlight": true,
               "confidence": "high",
               "note": "Sharp overhead serve receive from left-back directly to front-right setter zone",
-              "playerName": "Daniel",
+              "playerName": "Kevin",
               "matchId": "2026-12-07-bye-week-vs-no17",
               "matchTitle": "BYE WEEK vs No 17 is Still Single Lol",
               "matchDate": "2026-12-07",
@@ -13554,35 +13554,35 @@
             "acePct": 11.1
           },
           "passes": {
-            "attempts": 19,
+            "attempts": 20,
             "in": 16,
-            "good": 12,
-            "playable": 4,
-            "shanks": 3,
-            "inPct": 84.2,
-            "goodPct": 63.2
+            "good": 13,
+            "playable": 3,
+            "shanks": 4,
+            "inPct": 80.0,
+            "goodPct": 65.0
           },
           "serveReceive": {
-            "attempts": 10,
-            "in": 9,
+            "attempts": 9,
+            "in": 8,
             "good": 8,
-            "playable": 1,
+            "playable": 0,
             "shanks": 1,
-            "inPct": 90.0,
-            "goodPct": 80.0
+            "inPct": 88.9,
+            "goodPct": 88.9
           },
           "spikes": {
-            "attempts": 7,
-            "in": 7,
-            "inPlay": 7,
-            "out": 0,
-            "kills": 0,
-            "blocked": 0,
-            "inPct": 100.0,
-            "killPct": 0.0
+            "attempts": 12,
+            "in": 11,
+            "inPlay": 9,
+            "out": 1,
+            "kills": 2,
+            "blocked": 1,
+            "inPct": 91.7,
+            "killPct": 16.7
           },
-          "highlightsCount": 11,
-          "eventsCount": 35
+          "highlightsCount": 14,
+          "eventsCount": 41
         },
         {
           "playerId": "erica",
@@ -13597,35 +13597,35 @@
             "acePct": 0.0
           },
           "passes": {
-            "attempts": 22,
-            "in": 21,
-            "good": 15,
-            "playable": 6,
+            "attempts": 18,
+            "in": 17,
+            "good": 12,
+            "playable": 5,
             "shanks": 1,
-            "inPct": 95.5,
-            "goodPct": 68.2
+            "inPct": 94.4,
+            "goodPct": 66.7
           },
           "serveReceive": {
-            "attempts": 5,
-            "in": 5,
-            "good": 4,
+            "attempts": 4,
+            "in": 4,
+            "good": 3,
             "playable": 1,
             "shanks": 0,
             "inPct": 100.0,
-            "goodPct": 80.0
+            "goodPct": 75.0
           },
           "spikes": {
-            "attempts": 18,
-            "in": 11,
-            "inPlay": 6,
+            "attempts": 21,
+            "in": 14,
+            "inPlay": 8,
             "out": 7,
-            "kills": 5,
+            "kills": 6,
             "blocked": 2,
-            "inPct": 61.1,
-            "killPct": 27.8
+            "inPct": 66.7,
+            "killPct": 28.6
           },
-          "highlightsCount": 14,
-          "eventsCount": 48
+          "highlightsCount": 13,
+          "eventsCount": 47
         },
         {
           "playerId": "daniel",
@@ -13640,35 +13640,35 @@
             "acePct": 9.1
           },
           "passes": {
-            "attempts": 25,
+            "attempts": 24,
             "in": 22,
             "good": 16,
             "playable": 6,
-            "shanks": 3,
-            "inPct": 88.0,
-            "goodPct": 64.0
+            "shanks": 2,
+            "inPct": 91.7,
+            "goodPct": 66.7
           },
           "serveReceive": {
-            "attempts": 12,
-            "in": 11,
-            "good": 7,
+            "attempts": 11,
+            "in": 10,
+            "good": 6,
             "playable": 4,
             "shanks": 1,
-            "inPct": 91.7,
-            "goodPct": 58.3
+            "inPct": 90.9,
+            "goodPct": 54.5
           },
           "spikes": {
-            "attempts": 19,
-            "in": 16,
-            "inPlay": 12,
-            "out": 3,
-            "kills": 4,
-            "blocked": 1,
-            "inPct": 84.2,
-            "killPct": 21.1
+            "attempts": 14,
+            "in": 12,
+            "inPlay": 10,
+            "out": 2,
+            "kills": 2,
+            "blocked": 0,
+            "inPct": 85.7,
+            "killPct": 14.3
           },
-          "highlightsCount": 14,
-          "eventsCount": 56
+          "highlightsCount": 11,
+          "eventsCount": 50
         },
         {
           "playerId": "jenny",
@@ -13683,35 +13683,35 @@
             "acePct": 14.3
           },
           "passes": {
-            "attempts": 19,
-            "in": 15,
-            "good": 9,
-            "playable": 6,
+            "attempts": 22,
+            "in": 18,
+            "good": 11,
+            "playable": 7,
             "shanks": 4,
-            "inPct": 78.9,
-            "goodPct": 47.4
+            "inPct": 81.8,
+            "goodPct": 50.0
           },
           "serveReceive": {
-            "attempts": 10,
-            "in": 8,
-            "good": 3,
-            "playable": 5,
+            "attempts": 12,
+            "in": 10,
+            "good": 4,
+            "playable": 6,
             "shanks": 2,
-            "inPct": 80.0,
-            "goodPct": 30.0
+            "inPct": 83.3,
+            "goodPct": 33.3
           },
           "spikes": {
-            "attempts": 10,
-            "in": 8,
-            "inPlay": 4,
+            "attempts": 9,
+            "in": 7,
+            "inPlay": 3,
             "out": 2,
             "kills": 4,
             "blocked": 1,
-            "inPct": 80.0,
-            "killPct": 40.0
+            "inPct": 77.8,
+            "killPct": 44.4
           },
-          "highlightsCount": 10,
-          "eventsCount": 36
+          "highlightsCount": 11,
+          "eventsCount": 38
         },
         {
           "playerId": "blair",
@@ -13744,17 +13744,17 @@
             "goodPct": 0.0
           },
           "spikes": {
-            "attempts": 7,
-            "in": 7,
-            "inPlay": 4,
+            "attempts": 6,
+            "in": 6,
+            "inPlay": 3,
             "out": 0,
             "kills": 3,
             "blocked": 0,
             "inPct": 100.0,
-            "killPct": 42.9
+            "killPct": 50.0
           },
           "highlightsCount": 7,
-          "eventsCount": 39
+          "eventsCount": 38
         },
         {
           "playerId": "kevin",
@@ -13769,32 +13769,32 @@
             "acePct": 0.0
           },
           "passes": {
-            "attempts": 21,
-            "in": 17,
-            "good": 14,
-            "playable": 3,
-            "shanks": 4,
-            "inPct": 81.0,
-            "goodPct": 66.7
-          },
-          "serveReceive": {
-            "attempts": 11,
-            "in": 8,
-            "good": 7,
-            "playable": 1,
-            "shanks": 3,
-            "inPct": 72.7,
-            "goodPct": 63.6
-          },
-          "spikes": {
             "attempts": 22,
             "in": 18,
+            "good": 14,
+            "playable": 4,
+            "shanks": 4,
+            "inPct": 81.8,
+            "goodPct": 63.6
+          },
+          "serveReceive": {
+            "attempts": 12,
+            "in": 9,
+            "good": 8,
+            "playable": 1,
+            "shanks": 3,
+            "inPct": 75.0,
+            "goodPct": 66.7
+          },
+          "spikes": {
+            "attempts": 21,
+            "in": 17,
             "inPlay": 3,
             "out": 4,
-            "kills": 15,
+            "kills": 14,
             "blocked": 1,
-            "inPct": 81.8,
-            "killPct": 68.2
+            "inPct": 81.0,
+            "killPct": 66.7
           },
           "highlightsCount": 24,
           "eventsCount": 50
@@ -14168,7 +14168,7 @@
         {
           "id": "s1-r08-e01",
           "timestampSec": 151.0,
-          "playerId": "erica",
+          "playerId": "jenny",
           "category": "pass",
           "outcome": "good",
           "errorDetail": null,
@@ -14176,7 +14176,7 @@
           "isHighlight": true,
           "confidence": "high",
           "note": "Clean serve receive to middle-right setting up Kevin's kill",
-          "playerName": "Erica",
+          "playerName": "Jenny",
           "matchId": "2026-12-07-bye-week-vs-no17",
           "matchTitle": "BYE WEEK vs No 17 is Still Single Lol",
           "matchDate": "2026-12-07",
@@ -14560,7 +14560,7 @@
         {
           "id": "s1-r11-e04",
           "timestampSec": 249.0,
-          "playerId": "blair",
+          "playerId": "selina",
           "category": "spike",
           "outcome": "in_play",
           "errorDetail": null,
@@ -14568,7 +14568,7 @@
           "isHighlight": false,
           "confidence": "high",
           "note": "Right-side standing attack/roll shot dug and kept in play by opponent",
-          "playerName": "Blair",
+          "playerName": "Selina",
           "matchId": "2026-12-07-bye-week-vs-no17",
           "matchTitle": "BYE WEEK vs No 17 is Still Single Lol",
           "matchDate": "2026-12-07",
@@ -15008,15 +15008,15 @@
         {
           "id": "s1-r20-e03",
           "timestampSec": 451.0,
-          "playerId": "daniel",
+          "playerId": "erica",
           "category": "spike",
           "outcome": "in_play",
           "errorDetail": null,
           "isServeReceive": false,
           "isHighlight": false,
           "confidence": "high",
-          "note": "Middle-left attack hit over the net, dug high by opponents",
-          "playerName": "Daniel",
+          "note": "Left-side jump attack hit over the net, dug high by opponents",
+          "playerName": "Erica",
           "matchId": "2026-12-07-bye-week-vs-no17",
           "matchTitle": "BYE WEEK vs No 17 is Still Single Lol",
           "matchDate": "2026-12-07",
@@ -15092,15 +15092,15 @@
         {
           "id": "s1-r20-e06",
           "timestampSec": 463.0,
-          "playerId": "kevin",
+          "playerId": "jenny",
           "category": "pass",
           "outcome": "good",
           "errorDetail": null,
           "isServeReceive": false,
           "isHighlight": false,
           "confidence": "high",
-          "note": "Controlled free-ball pass from center-back to setter Blair",
-          "playerName": "Kevin",
+          "note": "Controlled free-ball pass from center-left to setter Blair",
+          "playerName": "Jenny",
           "matchId": "2026-12-07-bye-week-vs-no17",
           "matchTitle": "BYE WEEK vs No 17 is Still Single Lol",
           "matchDate": "2026-12-07",
@@ -15316,15 +15316,15 @@
         {
           "id": "s1-r26-e02",
           "timestampSec": 584.0,
-          "playerId": "erica",
+          "playerId": "kevin",
           "category": "pass",
           "outcome": "playable",
           "errorDetail": null,
           "isServeReceive": false,
           "isHighlight": false,
-          "confidence": "medium",
+          "confidence": "high",
           "note": "Forearm pass on the left side off opponent return; Blair sprints across to left-center to set outside",
-          "playerName": "Erica",
+          "playerName": "Kevin",
           "matchId": "2026-12-07-bye-week-vs-no17",
           "matchTitle": "BYE WEEK vs No 17 is Still Single Lol",
           "matchDate": "2026-12-07",
@@ -15344,7 +15344,7 @@
         {
           "id": "s1-r26-e03",
           "timestampSec": 588.0,
-          "playerId": "jenny",
+          "playerId": "erica",
           "category": "spike",
           "outcome": "kill",
           "errorDetail": null,
@@ -15352,7 +15352,7 @@
           "isHighlight": true,
           "confidence": "high",
           "note": "Left-pin attack hit over the net that scores directly on the far court",
-          "playerName": "Jenny",
+          "playerName": "Erica",
           "matchId": "2026-12-07-bye-week-vs-no17",
           "matchTitle": "BYE WEEK vs No 17 is Still Single Lol",
           "matchDate": "2026-12-07",
@@ -15428,7 +15428,7 @@
         {
           "id": "s1-r28-e02",
           "timestampSec": 633.0,
-          "playerId": "erica",
+          "playerId": "jenny",
           "category": "pass",
           "outcome": "good",
           "errorDetail": null,
@@ -15436,7 +15436,7 @@
           "isHighlight": true,
           "confidence": "high",
           "note": "Clean defensive dig on the left side directly to setter Blair",
-          "playerName": "Erica",
+          "playerName": "Jenny",
           "matchId": "2026-12-07-bye-week-vs-no17",
           "matchTitle": "BYE WEEK vs No 17 is Still Single Lol",
           "matchDate": "2026-12-07",
@@ -15568,7 +15568,7 @@
         {
           "id": "s1-r30-e03",
           "timestampSec": 680.0,
-          "playerId": "jenny",
+          "playerId": "erica",
           "category": "spike",
           "outcome": "in_play",
           "errorDetail": null,
@@ -15576,7 +15576,7 @@
           "isHighlight": false,
           "confidence": "high",
           "note": "Left-side attack over the net dug by opponent",
-          "playerName": "Jenny",
+          "playerName": "Erica",
           "matchId": "2026-12-07-bye-week-vs-no17",
           "matchTitle": "BYE WEEK vs No 17 is Still Single Lol",
           "matchDate": "2026-12-07",
@@ -15680,7 +15680,7 @@
         {
           "id": "s1-r31-e02",
           "timestampSec": 708.0,
-          "playerId": "daniel",
+          "playerId": "selina",
           "category": "spike",
           "outcome": "in_play",
           "errorDetail": null,
@@ -15688,7 +15688,7 @@
           "isHighlight": false,
           "confidence": "high",
           "note": "Left-pin jump spike over the net dug by opponent",
-          "playerName": "Daniel",
+          "playerName": "Selina",
           "matchId": "2026-12-07-bye-week-vs-no17",
           "matchTitle": "BYE WEEK vs No 17 is Still Single Lol",
           "matchDate": "2026-12-07",
@@ -15960,7 +15960,7 @@
         {
           "id": "s1-r35-e01",
           "timestampSec": 804.0,
-          "playerId": "selina",
+          "playerId": "jenny",
           "category": "pass",
           "outcome": "playable",
           "errorDetail": null,
@@ -15968,7 +15968,7 @@
           "isHighlight": false,
           "confidence": "high",
           "note": "Serve-receive pass off-target toward right sideline, forcing Blair to push a high free ball over",
-          "playerName": "Selina",
+          "playerName": "Jenny",
           "matchId": "2026-12-07-bye-week-vs-no17",
           "matchTitle": "BYE WEEK vs No 17 is Still Single Lol",
           "matchDate": "2026-12-07",
@@ -16296,15 +16296,15 @@
         {
           "id": "s1-r41-e02",
           "timestampSec": 945.0,
-          "playerId": "kevin",
+          "playerId": "jenny",
           "category": "spike",
           "outcome": "kill",
           "errorDetail": null,
           "isServeReceive": false,
           "isHighlight": true,
           "confidence": "high",
-          "note": "Outside left-pin spike kill off Blair's set; opponent dives unsuccessfully",
-          "playerName": "Kevin",
+          "note": "Middle-left jump attack/tip kill off Blair's set; opponent dives unsuccessfully in center of far court",
+          "playerName": "Jenny",
           "matchId": "2026-12-07-bye-week-vs-no17",
           "matchTitle": "BYE WEEK vs No 17 is Still Single Lol",
           "matchDate": "2026-12-07",
@@ -16548,7 +16548,7 @@
         {
           "id": "s1-r45-e03",
           "timestampSec": 1037.0,
-          "playerId": "jenny",
+          "playerId": "selina",
           "category": "pass",
           "outcome": "good",
           "errorDetail": null,
@@ -16556,7 +16556,7 @@
           "isHighlight": true,
           "confidence": "high",
           "note": "Low crouched pass/dig on right-mid off opponent free-ball return, cleanly to setter Blair",
-          "playerName": "Jenny",
+          "playerName": "Selina",
           "matchId": "2026-12-07-bye-week-vs-no17",
           "matchTitle": "BYE WEEK vs No 17 is Still Single Lol",
           "matchDate": "2026-12-07",
@@ -16996,7 +16996,7 @@
         {
           "id": "s2-r05-e02",
           "timestampSec": 123.3,
-          "playerId": "daniel",
+          "playerId": "selina",
           "category": "spike",
           "outcome": "kill",
           "errorDetail": null,
@@ -17004,7 +17004,7 @@
           "isHighlight": true,
           "confidence": "high",
           "note": "Left-pin jump spike kill cross-court",
-          "playerName": "Daniel",
+          "playerName": "Selina",
           "matchId": "2026-12-07-bye-week-vs-no17",
           "matchTitle": "BYE WEEK vs No 17 is Still Single Lol",
           "matchDate": "2026-12-07",
@@ -17304,15 +17304,15 @@
         {
           "id": "s2-r09-e02",
           "timestampSec": 224.5,
-          "playerId": "daniel",
+          "playerId": "selina",
           "category": "spike",
           "outcome": "error",
           "errorDetail": "blocked",
           "isServeReceive": false,
           "isHighlight": false,
           "confidence": "high",
-          "note": "Front-center/right jump spike stuff-blocked straight back onto our court",
-          "playerName": "Daniel",
+          "note": "Right-pin jump attack/push stuff-blocked straight back onto our court",
+          "playerName": "Selina",
           "matchId": "2026-12-07-bye-week-vs-no17",
           "matchTitle": "BYE WEEK vs No 17 is Still Single Lol",
           "matchDate": "2026-12-07",
@@ -18060,15 +18060,15 @@
         {
           "id": "s2-r21-e03",
           "timestampSec": 485.0,
-          "playerId": "daniel",
+          "playerId": "selina",
           "category": "pass",
           "outcome": "shank",
           "errorDetail": null,
           "isServeReceive": false,
           "isHighlight": false,
           "confidence": "high",
-          "note": "Lunges forward-right to dig opponent's high shot in center-left seam with Selina, shanking ball off arms to floor",
-          "playerName": "Daniel",
+          "note": "Reaches left with outstretched left arm to stab at opponent's high shot in center-left seam, shanking it wide left past Daniel",
+          "playerName": "Selina",
           "matchId": "2026-12-07-bye-week-vs-no17",
           "matchTitle": "BYE WEEK vs No 17 is Still Single Lol",
           "matchDate": "2026-12-07",
@@ -18452,7 +18452,7 @@
         {
           "id": "s2-r28-e05",
           "timestampSec": 627.0,
-          "playerId": "daniel",
+          "playerId": "jenny",
           "category": "pass",
           "outcome": "good",
           "errorDetail": null,
@@ -18460,7 +18460,7 @@
           "isHighlight": false,
           "confidence": "high",
           "note": "Controlled overhead pass near front-middle off opponent return straight to setter Blair",
-          "playerName": "Daniel",
+          "playerName": "Jenny",
           "matchId": "2026-12-07-bye-week-vs-no17",
           "matchTitle": "BYE WEEK vs No 17 is Still Single Lol",
           "matchDate": "2026-12-07",
@@ -18480,7 +18480,7 @@
         {
           "id": "s2-r28-e06",
           "timestampSec": 630.5,
-          "playerId": "daniel",
+          "playerId": "selina",
           "category": "spike",
           "outcome": "kill",
           "errorDetail": null,
@@ -18488,7 +18488,7 @@
           "isHighlight": true,
           "confidence": "high",
           "note": "Hard left-side jump spike kill off Blair's set to end the long rally",
-          "playerName": "Daniel",
+          "playerName": "Selina",
           "matchId": "2026-12-07-bye-week-vs-no17",
           "matchTitle": "BYE WEEK vs No 17 is Still Single Lol",
           "matchDate": "2026-12-07",
@@ -18816,7 +18816,7 @@
         {
           "id": "s2-r32-e03",
           "timestampSec": 733.5,
-          "playerId": "jenny",
+          "playerId": "daniel",
           "category": "pass",
           "outcome": "good",
           "errorDetail": null,
@@ -18824,7 +18824,7 @@
           "isHighlight": false,
           "confidence": "high",
           "note": "Clean forearm free-ball pass directly to setter Blair at the net",
-          "playerName": "Jenny",
+          "playerName": "Daniel",
           "matchId": "2026-12-07-bye-week-vs-no17",
           "matchTitle": "BYE WEEK vs No 17 is Still Single Lol",
           "matchDate": "2026-12-07",
@@ -20300,7 +20300,7 @@
         {
           "id": "s3-r05-e02",
           "timestampSec": 100.5,
-          "playerId": "erica",
+          "playerId": "daniel",
           "category": "pass",
           "outcome": "good",
           "errorDetail": null,
@@ -20308,7 +20308,7 @@
           "isHighlight": false,
           "confidence": "high",
           "note": "Clean free-ball pass off opponent overpass directly to Jenny at front-center",
-          "playerName": "Erica",
+          "playerName": "Daniel",
           "matchId": "2026-12-07-bye-week-vs-no17",
           "matchTitle": "BYE WEEK vs No 17 is Still Single Lol",
           "matchDate": "2026-12-07",
@@ -20496,7 +20496,7 @@
         {
           "id": "s3-r06-e01",
           "timestampSec": 146.5,
-          "playerId": "daniel",
+          "playerId": "kevin",
           "category": "pass",
           "outcome": "good",
           "errorDetail": null,
@@ -20504,7 +20504,7 @@
           "isHighlight": true,
           "confidence": "high",
           "note": "Sharp overhead serve receive from left-back directly to front-right setter zone",
-          "playerName": "Daniel",
+          "playerName": "Kevin",
           "matchId": "2026-12-07-bye-week-vs-no17",
           "matchTitle": "BYE WEEK vs No 17 is Still Single Lol",
           "matchDate": "2026-12-07",
@@ -21564,7 +21564,7 @@
     {
       "id": "s1-r08-e01",
       "timestampSec": 151.0,
-      "playerId": "erica",
+      "playerId": "jenny",
       "category": "pass",
       "outcome": "good",
       "errorDetail": null,
@@ -21572,7 +21572,7 @@
       "isHighlight": true,
       "confidence": "high",
       "note": "Clean serve receive to middle-right setting up Kevin's kill",
-      "playerName": "Erica",
+      "playerName": "Jenny",
       "matchId": "2026-12-07-bye-week-vs-no17",
       "matchTitle": "BYE WEEK vs No 17 is Still Single Lol",
       "matchDate": "2026-12-07",
@@ -21956,7 +21956,7 @@
     {
       "id": "s1-r11-e04",
       "timestampSec": 249.0,
-      "playerId": "blair",
+      "playerId": "selina",
       "category": "spike",
       "outcome": "in_play",
       "errorDetail": null,
@@ -21964,7 +21964,7 @@
       "isHighlight": false,
       "confidence": "high",
       "note": "Right-side standing attack/roll shot dug and kept in play by opponent",
-      "playerName": "Blair",
+      "playerName": "Selina",
       "matchId": "2026-12-07-bye-week-vs-no17",
       "matchTitle": "BYE WEEK vs No 17 is Still Single Lol",
       "matchDate": "2026-12-07",
@@ -22404,15 +22404,15 @@
     {
       "id": "s1-r20-e03",
       "timestampSec": 451.0,
-      "playerId": "daniel",
+      "playerId": "erica",
       "category": "spike",
       "outcome": "in_play",
       "errorDetail": null,
       "isServeReceive": false,
       "isHighlight": false,
       "confidence": "high",
-      "note": "Middle-left attack hit over the net, dug high by opponents",
-      "playerName": "Daniel",
+      "note": "Left-side jump attack hit over the net, dug high by opponents",
+      "playerName": "Erica",
       "matchId": "2026-12-07-bye-week-vs-no17",
       "matchTitle": "BYE WEEK vs No 17 is Still Single Lol",
       "matchDate": "2026-12-07",
@@ -22488,15 +22488,15 @@
     {
       "id": "s1-r20-e06",
       "timestampSec": 463.0,
-      "playerId": "kevin",
+      "playerId": "jenny",
       "category": "pass",
       "outcome": "good",
       "errorDetail": null,
       "isServeReceive": false,
       "isHighlight": false,
       "confidence": "high",
-      "note": "Controlled free-ball pass from center-back to setter Blair",
-      "playerName": "Kevin",
+      "note": "Controlled free-ball pass from center-left to setter Blair",
+      "playerName": "Jenny",
       "matchId": "2026-12-07-bye-week-vs-no17",
       "matchTitle": "BYE WEEK vs No 17 is Still Single Lol",
       "matchDate": "2026-12-07",
@@ -22712,15 +22712,15 @@
     {
       "id": "s1-r26-e02",
       "timestampSec": 584.0,
-      "playerId": "erica",
+      "playerId": "kevin",
       "category": "pass",
       "outcome": "playable",
       "errorDetail": null,
       "isServeReceive": false,
       "isHighlight": false,
-      "confidence": "medium",
+      "confidence": "high",
       "note": "Forearm pass on the left side off opponent return; Blair sprints across to left-center to set outside",
-      "playerName": "Erica",
+      "playerName": "Kevin",
       "matchId": "2026-12-07-bye-week-vs-no17",
       "matchTitle": "BYE WEEK vs No 17 is Still Single Lol",
       "matchDate": "2026-12-07",
@@ -22740,7 +22740,7 @@
     {
       "id": "s1-r26-e03",
       "timestampSec": 588.0,
-      "playerId": "jenny",
+      "playerId": "erica",
       "category": "spike",
       "outcome": "kill",
       "errorDetail": null,
@@ -22748,7 +22748,7 @@
       "isHighlight": true,
       "confidence": "high",
       "note": "Left-pin attack hit over the net that scores directly on the far court",
-      "playerName": "Jenny",
+      "playerName": "Erica",
       "matchId": "2026-12-07-bye-week-vs-no17",
       "matchTitle": "BYE WEEK vs No 17 is Still Single Lol",
       "matchDate": "2026-12-07",
@@ -22824,7 +22824,7 @@
     {
       "id": "s1-r28-e02",
       "timestampSec": 633.0,
-      "playerId": "erica",
+      "playerId": "jenny",
       "category": "pass",
       "outcome": "good",
       "errorDetail": null,
@@ -22832,7 +22832,7 @@
       "isHighlight": true,
       "confidence": "high",
       "note": "Clean defensive dig on the left side directly to setter Blair",
-      "playerName": "Erica",
+      "playerName": "Jenny",
       "matchId": "2026-12-07-bye-week-vs-no17",
       "matchTitle": "BYE WEEK vs No 17 is Still Single Lol",
       "matchDate": "2026-12-07",
@@ -22964,7 +22964,7 @@
     {
       "id": "s1-r30-e03",
       "timestampSec": 680.0,
-      "playerId": "jenny",
+      "playerId": "erica",
       "category": "spike",
       "outcome": "in_play",
       "errorDetail": null,
@@ -22972,7 +22972,7 @@
       "isHighlight": false,
       "confidence": "high",
       "note": "Left-side attack over the net dug by opponent",
-      "playerName": "Jenny",
+      "playerName": "Erica",
       "matchId": "2026-12-07-bye-week-vs-no17",
       "matchTitle": "BYE WEEK vs No 17 is Still Single Lol",
       "matchDate": "2026-12-07",
@@ -23076,7 +23076,7 @@
     {
       "id": "s1-r31-e02",
       "timestampSec": 708.0,
-      "playerId": "daniel",
+      "playerId": "selina",
       "category": "spike",
       "outcome": "in_play",
       "errorDetail": null,
@@ -23084,7 +23084,7 @@
       "isHighlight": false,
       "confidence": "high",
       "note": "Left-pin jump spike over the net dug by opponent",
-      "playerName": "Daniel",
+      "playerName": "Selina",
       "matchId": "2026-12-07-bye-week-vs-no17",
       "matchTitle": "BYE WEEK vs No 17 is Still Single Lol",
       "matchDate": "2026-12-07",
@@ -23356,7 +23356,7 @@
     {
       "id": "s1-r35-e01",
       "timestampSec": 804.0,
-      "playerId": "selina",
+      "playerId": "jenny",
       "category": "pass",
       "outcome": "playable",
       "errorDetail": null,
@@ -23364,7 +23364,7 @@
       "isHighlight": false,
       "confidence": "high",
       "note": "Serve-receive pass off-target toward right sideline, forcing Blair to push a high free ball over",
-      "playerName": "Selina",
+      "playerName": "Jenny",
       "matchId": "2026-12-07-bye-week-vs-no17",
       "matchTitle": "BYE WEEK vs No 17 is Still Single Lol",
       "matchDate": "2026-12-07",
@@ -23692,15 +23692,15 @@
     {
       "id": "s1-r41-e02",
       "timestampSec": 945.0,
-      "playerId": "kevin",
+      "playerId": "jenny",
       "category": "spike",
       "outcome": "kill",
       "errorDetail": null,
       "isServeReceive": false,
       "isHighlight": true,
       "confidence": "high",
-      "note": "Outside left-pin spike kill off Blair's set; opponent dives unsuccessfully",
-      "playerName": "Kevin",
+      "note": "Middle-left jump attack/tip kill off Blair's set; opponent dives unsuccessfully in center of far court",
+      "playerName": "Jenny",
       "matchId": "2026-12-07-bye-week-vs-no17",
       "matchTitle": "BYE WEEK vs No 17 is Still Single Lol",
       "matchDate": "2026-12-07",
@@ -23944,7 +23944,7 @@
     {
       "id": "s1-r45-e03",
       "timestampSec": 1037.0,
-      "playerId": "jenny",
+      "playerId": "selina",
       "category": "pass",
       "outcome": "good",
       "errorDetail": null,
@@ -23952,7 +23952,7 @@
       "isHighlight": true,
       "confidence": "high",
       "note": "Low crouched pass/dig on right-mid off opponent free-ball return, cleanly to setter Blair",
-      "playerName": "Jenny",
+      "playerName": "Selina",
       "matchId": "2026-12-07-bye-week-vs-no17",
       "matchTitle": "BYE WEEK vs No 17 is Still Single Lol",
       "matchDate": "2026-12-07",
@@ -24392,7 +24392,7 @@
     {
       "id": "s2-r05-e02",
       "timestampSec": 123.3,
-      "playerId": "daniel",
+      "playerId": "selina",
       "category": "spike",
       "outcome": "kill",
       "errorDetail": null,
@@ -24400,7 +24400,7 @@
       "isHighlight": true,
       "confidence": "high",
       "note": "Left-pin jump spike kill cross-court",
-      "playerName": "Daniel",
+      "playerName": "Selina",
       "matchId": "2026-12-07-bye-week-vs-no17",
       "matchTitle": "BYE WEEK vs No 17 is Still Single Lol",
       "matchDate": "2026-12-07",
@@ -24700,15 +24700,15 @@
     {
       "id": "s2-r09-e02",
       "timestampSec": 224.5,
-      "playerId": "daniel",
+      "playerId": "selina",
       "category": "spike",
       "outcome": "error",
       "errorDetail": "blocked",
       "isServeReceive": false,
       "isHighlight": false,
       "confidence": "high",
-      "note": "Front-center/right jump spike stuff-blocked straight back onto our court",
-      "playerName": "Daniel",
+      "note": "Right-pin jump attack/push stuff-blocked straight back onto our court",
+      "playerName": "Selina",
       "matchId": "2026-12-07-bye-week-vs-no17",
       "matchTitle": "BYE WEEK vs No 17 is Still Single Lol",
       "matchDate": "2026-12-07",
@@ -25456,15 +25456,15 @@
     {
       "id": "s2-r21-e03",
       "timestampSec": 485.0,
-      "playerId": "daniel",
+      "playerId": "selina",
       "category": "pass",
       "outcome": "shank",
       "errorDetail": null,
       "isServeReceive": false,
       "isHighlight": false,
       "confidence": "high",
-      "note": "Lunges forward-right to dig opponent's high shot in center-left seam with Selina, shanking ball off arms to floor",
-      "playerName": "Daniel",
+      "note": "Reaches left with outstretched left arm to stab at opponent's high shot in center-left seam, shanking it wide left past Daniel",
+      "playerName": "Selina",
       "matchId": "2026-12-07-bye-week-vs-no17",
       "matchTitle": "BYE WEEK vs No 17 is Still Single Lol",
       "matchDate": "2026-12-07",
@@ -25848,7 +25848,7 @@
     {
       "id": "s2-r28-e05",
       "timestampSec": 627.0,
-      "playerId": "daniel",
+      "playerId": "jenny",
       "category": "pass",
       "outcome": "good",
       "errorDetail": null,
@@ -25856,7 +25856,7 @@
       "isHighlight": false,
       "confidence": "high",
       "note": "Controlled overhead pass near front-middle off opponent return straight to setter Blair",
-      "playerName": "Daniel",
+      "playerName": "Jenny",
       "matchId": "2026-12-07-bye-week-vs-no17",
       "matchTitle": "BYE WEEK vs No 17 is Still Single Lol",
       "matchDate": "2026-12-07",
@@ -25876,7 +25876,7 @@
     {
       "id": "s2-r28-e06",
       "timestampSec": 630.5,
-      "playerId": "daniel",
+      "playerId": "selina",
       "category": "spike",
       "outcome": "kill",
       "errorDetail": null,
@@ -25884,7 +25884,7 @@
       "isHighlight": true,
       "confidence": "high",
       "note": "Hard left-side jump spike kill off Blair's set to end the long rally",
-      "playerName": "Daniel",
+      "playerName": "Selina",
       "matchId": "2026-12-07-bye-week-vs-no17",
       "matchTitle": "BYE WEEK vs No 17 is Still Single Lol",
       "matchDate": "2026-12-07",
@@ -26212,7 +26212,7 @@
     {
       "id": "s2-r32-e03",
       "timestampSec": 733.5,
-      "playerId": "jenny",
+      "playerId": "daniel",
       "category": "pass",
       "outcome": "good",
       "errorDetail": null,
@@ -26220,7 +26220,7 @@
       "isHighlight": false,
       "confidence": "high",
       "note": "Clean forearm free-ball pass directly to setter Blair at the net",
-      "playerName": "Jenny",
+      "playerName": "Daniel",
       "matchId": "2026-12-07-bye-week-vs-no17",
       "matchTitle": "BYE WEEK vs No 17 is Still Single Lol",
       "matchDate": "2026-12-07",
@@ -27696,7 +27696,7 @@
     {
       "id": "s3-r05-e02",
       "timestampSec": 100.5,
-      "playerId": "erica",
+      "playerId": "daniel",
       "category": "pass",
       "outcome": "good",
       "errorDetail": null,
@@ -27704,7 +27704,7 @@
       "isHighlight": false,
       "confidence": "high",
       "note": "Clean free-ball pass off opponent overpass directly to Jenny at front-center",
-      "playerName": "Erica",
+      "playerName": "Daniel",
       "matchId": "2026-12-07-bye-week-vs-no17",
       "matchTitle": "BYE WEEK vs No 17 is Still Single Lol",
       "matchDate": "2026-12-07",
@@ -27892,7 +27892,7 @@
     {
       "id": "s3-r06-e01",
       "timestampSec": 146.5,
-      "playerId": "daniel",
+      "playerId": "kevin",
       "category": "pass",
       "outcome": "good",
       "errorDetail": null,
@@ -27900,7 +27900,7 @@
       "isHighlight": true,
       "confidence": "high",
       "note": "Sharp overhead serve receive from left-back directly to front-right setter zone",
-      "playerName": "Daniel",
+      "playerName": "Kevin",
       "matchId": "2026-12-07-bye-week-vs-no17",
       "matchTitle": "BYE WEEK vs No 17 is Still Single Lol",
       "matchDate": "2026-12-07",

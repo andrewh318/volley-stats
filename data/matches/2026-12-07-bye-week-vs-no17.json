@@ -314,7 +314,7 @@
             {
               "id": "s1-r08-e01",
               "timestampSec": 151.0,
-              "playerId": "erica",
+              "playerId": "jenny",
               "category": "pass",
               "outcome": "good",
               "errorDetail": null,
@@ -533,7 +533,7 @@
             {
               "id": "s1-r11-e04",
               "timestampSec": 249.0,
-              "playerId": "blair",
+              "playerId": "selina",
               "category": "spike",
               "outcome": "in_play",
               "errorDetail": null,
@@ -878,14 +878,14 @@
             {
               "id": "s1-r20-e03",
               "timestampSec": 451.0,
-              "playerId": "daniel",
+              "playerId": "erica",
               "category": "spike",
               "outcome": "in_play",
               "errorDetail": null,
               "isServeReceive": false,
               "isHighlight": false,
               "confidence": "high",
-              "note": "Middle-left attack hit over the net, dug high by opponents"
+              "note": "Left-side jump attack hit over the net, dug high by opponents"
             },
             {
               "id": "s1-r20-e04",
@@ -914,14 +914,14 @@
             {
               "id": "s1-r20-e06",
               "timestampSec": 463.0,
-              "playerId": "kevin",
+              "playerId": "jenny",
               "category": "pass",
               "outcome": "good",
               "errorDetail": null,
               "isServeReceive": false,
               "isHighlight": false,
               "confidence": "high",
-              "note": "Controlled free-ball pass from center-back to setter Blair"
+              "note": "Controlled free-ball pass from center-left to setter Blair"
             },
             {
               "id": "s1-r20-e07",
@@ -1111,19 +1111,19 @@
             {
               "id": "s1-r26-e02",
               "timestampSec": 584.0,
-              "playerId": "erica",
+              "playerId": "kevin",
               "category": "pass",
               "outcome": "playable",
               "errorDetail": null,
               "isServeReceive": false,
               "isHighlight": false,
-              "confidence": "medium",
+              "confidence": "high",
               "note": "Forearm pass on the left side off opponent return; Blair sprints across to left-center to set outside"
             },
             {
               "id": "s1-r26-e03",
               "timestampSec": 588.0,
-              "playerId": "jenny",
+              "playerId": "erica",
               "category": "spike",
               "outcome": "kill",
               "errorDetail": null,
@@ -1193,7 +1193,7 @@
             {
               "id": "s1-r28-e02",
               "timestampSec": 633.0,
-              "playerId": "erica",
+              "playerId": "jenny",
               "category": "pass",
               "outcome": "good",
               "errorDetail": null,
@@ -1287,7 +1287,7 @@
             {
               "id": "s1-r30-e03",
               "timestampSec": 680.0,
-              "playerId": "jenny",
+              "playerId": "erica",
               "category": "spike",
               "outcome": "in_play",
               "errorDetail": null,
@@ -1352,7 +1352,7 @@
             {
               "id": "s1-r31-e02",
               "timestampSec": 708.0,
-              "playerId": "daniel",
+              "playerId": "selina",
               "category": "spike",
               "outcome": "in_play",
               "errorDetail": null,
@@ -1540,7 +1540,7 @@
             {
               "id": "s1-r35-e01",
               "timestampSec": 804.0,
-              "playerId": "selina",
+              "playerId": "jenny",
               "category": "pass",
               "outcome": "playable",
               "errorDetail": null,
@@ -1786,14 +1786,14 @@
             {
               "id": "s1-r41-e02",
               "timestampSec": 945.0,
-              "playerId": "kevin",
+              "playerId": "jenny",
               "category": "spike",
               "outcome": "kill",
               "errorDetail": null,
               "isServeReceive": false,
               "isHighlight": true,
               "confidence": "high",
-              "note": "Outside left-pin spike kill off Blair's set; opponent dives unsuccessfully"
+              "note": "Middle-left jump attack/tip kill off Blair's set; opponent dives unsuccessfully in center of far court"
             }
           ]
         },
@@ -1962,7 +1962,7 @@
             {
               "id": "s1-r45-e03",
               "timestampSec": 1037.0,
-              "playerId": "jenny",
+              "playerId": "selina",
               "category": "pass",
               "outcome": "good",
               "errorDetail": null,
@@ -2269,7 +2269,7 @@
             {
               "id": "s2-r05-e02",
               "timestampSec": 123.3,
-              "playerId": "daniel",
+              "playerId": "selina",
               "category": "spike",
               "outcome": "kill",
               "errorDetail": null,
@@ -2469,14 +2469,14 @@
             {
               "id": "s2-r09-e02",
               "timestampSec": 224.5,
-              "playerId": "daniel",
+              "playerId": "selina",
               "category": "spike",
               "outcome": "error",
               "errorDetail": "blocked",
               "isServeReceive": false,
               "isHighlight": false,
               "confidence": "high",
-              "note": "Front-center/right jump spike stuff-blocked straight back onto our court"
+              "note": "Right-pin jump attack/push stuff-blocked straight back onto our court"
             }
           ]
         },
@@ -2996,14 +2996,14 @@
             {
               "id": "s2-r21-e03",
               "timestampSec": 485.0,
-              "playerId": "daniel",
+              "playerId": "selina",
               "category": "pass",
               "outcome": "shank",
               "errorDetail": null,
               "isServeReceive": false,
               "isHighlight": false,
               "confidence": "high",
-              "note": "Lunges forward-right to dig opponent's high shot in center-left seam with Selina, shanking ball off arms to floor"
+              "note": "Reaches left with outstretched left arm to stab at opponent's high shot in center-left seam, shanking it wide left past Daniel"
             }
           ]
         },
@@ -3283,7 +3283,7 @@
             {
               "id": "s2-r28-e05",
               "timestampSec": 627.0,
-              "playerId": "daniel",
+              "playerId": "jenny",
               "category": "pass",
               "outcome": "good",
               "errorDetail": null,
@@ -3295,7 +3295,7 @@
             {
               "id": "s2-r28-e06",
               "timestampSec": 630.5,
-              "playerId": "daniel",
+              "playerId": "selina",
               "category": "spike",
               "outcome": "kill",
               "errorDetail": null,
@@ -3507,7 +3507,7 @@
             {
               "id": "s2-r32-e03",
               "timestampSec": 733.5,
-              "playerId": "jenny",
+              "playerId": "daniel",
               "category": "pass",
               "outcome": "good",
               "errorDetail": null,
@@ -4478,7 +4478,7 @@
             {
               "id": "s3-r05-e02",
               "timestampSec": 100.5,
-              "playerId": "erica",
+              "playerId": "daniel",
               "category": "pass",
               "outcome": "good",
               "errorDetail": null,
@@ -4579,7 +4579,7 @@
             {
               "id": "s3-r06-e01",
               "timestampSec": 146.5,
-              "playerId": "daniel",
+              "playerId": "kevin",
               "category": "pass",
               "outcome": "good",
               "errorDetail": null,

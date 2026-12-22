@@ -47,7 +47,9 @@ Fan out across subagents (one per 1–2 chunks) using `invoke_subagent` (`TypeNa
   - Set `confidence: "low"` whenever occlusion, camera distance, or fast motion makes player identity or in/out uncertain, and explain why in `note`.
 - Each subagent writes its JSON directly to `.cache/videos/<video_id>/chunks_out/chunk_XX.json`.
 
-## Step 4: Merge, Validate, & Re-Check Low-Confidence Plays
+## Step 4: Merge, Validate, & Pass 2 High-Res Player-ID Verification
+
+1. Merge Pass 1 chunk JSONs and check the serve-order invariant (`pointWinner == next servingTeam`) + LED scoreboard:
 
 ```powershell
 python -m pipeline.merge_and_validate `
@@ -60,7 +62,17 @@ python -m pipeline.merge_and_validate `
   --outfits-json ".cache/videos/<video_id>/outfits.json"
 ```
 
-Inspect any validation warnings or `low` confidence plays. Use `python -m pipeline.extract_zoom --video-id <id> --start <s1> --end <s2>` to inspect ambiguous plays at full resolution before finalizing.
+2. **Pass 2 High-Res Contact-Sheet Verification (CRITICAL for accurate player attribution when multiple players wear similar shirt colors!):**
+   - Generate crisp 3-frame (`t-0.45s`, `t`, `t+0.45s`) zoomed 1080p contact sheets (4 events per `1920x1400` JPEG):
+     ```powershell
+     python -m pipeline.build_verify_sheets --match-id "<YYYY-MM-DD-week-N>"
+     ```
+   - Fan out parallel Pass 2 verifier subagents with both the **6-player visual reference card** AND batches of ~8–10 contact sheets each. Because JPEGs preserve native full resolution (unlike 300p/1fps MP4 video ingestion), Pass 2 reads jersey numbers (`#2`, `#12`), kneepads, shoes, and exact contact frames cleanly and writes verified patch JSONs.
+   - Apply all verified fixes and inspect the before/after diff:
+     ```powershell
+     python -m pipeline.apply_audit_fixes --match-id "<YYYY-MM-DD-week-N>" --fixes-dir ".cache/audit/<match-id>"
+     ```
+   - Use `python -m pipeline.extract_zoom --video-id <id> --start <s1> --end <s2>` for any remaining ambiguous rally.
 
 ## Step 5: Publish to GitHub Pages
 

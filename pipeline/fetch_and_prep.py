@@ -168,6 +168,7 @@ def build_timecoded_chunks(
     overlap_sec: int = 10,
     height: int = 720,
     fps: int = 15,
+    crop_court: bool = False,
     force: bool = False,
 ) -> list[dict[str, Any]]:
     """Split video into overlapping chunks with exact original YouTube MM:SS burned in."""
@@ -191,10 +192,12 @@ def build_timecoded_chunks(
         out_mp4 = chunks_dir / f"chunk_{idx:02d}.mp4"
         if force or not out_mp4.exists() or out_mp4.stat().st_size < 10_000:
             # Burn exact original YouTube timestamp (start + local pts) in top-left corner
-            # ffmpeg drawtext %{pts:hms:offset} prints HH:MM:SS.mmm -> use gmtime/hms offset
             ts_expr = f"%{{pts\\:hms\\:{start:.2f}}}"
+            # Safe ceiling-only crop when enabled: trims top 24% rafters/ceiling while keeping
+            # full bottom baseline (so servers are never cut off) and full width (keeping scoreboard).
+            crop_prefix = "crop=iw:ih*0.76:0:ih*0.24," if crop_court else ""
             vf = (
-                f"scale=-2:{height},fps={fps},"
+                f"{crop_prefix}scale=-2:{height},fps={fps},"
                 f"drawtext={font_opt}text='YT {ts_expr}':"
                 f"x=14:y=12:fontsize=26:fontcolor=yellow:box=1:boxcolor=black@0.75:boxborderw=8"
             )
@@ -262,6 +265,7 @@ def main() -> None:
     parser.add_argument("--overlap-sec", type=int, default=10, help="Overlap between chunks in seconds (default 10)")
     parser.add_argument("--height", type=int, default=720, help="Proxy height in pixels (default 720)")
     parser.add_argument("--fps", type=int, default=15, help="Proxy FPS (default 15)")
+    parser.add_argument("--crop-court", action="store_true", help="Trim top 24%% empty gym ceiling while preserving baseline server & scoreboard")
     parser.add_argument("--force", action="store_true", help="Re-encode chunks even if cached")
     args = parser.parse_args()
 
@@ -283,6 +287,7 @@ def main() -> None:
         overlap_sec=args.overlap_sec,
         height=args.height,
         fps=args.fps,
+        crop_court=args.crop_court,
         force=args.force,
     )
 
