@@ -17,11 +17,22 @@ python -m pipeline.fetch_and_prep --url "<YOUTUBE_URL>"
 
 This downloads the set to `.cache/videos/<video_id>/source.mp4`, generates a 6-frame `roster_contact_sheet.jpg`, and splits the video into 2-minute 720p timecode-stamped overlapping chunks (`chunk_00.mp4`, ...).
 
-## Step 2: Confirm Outfits & Court Side
+## Step 2: Confirm Outfits, Court Side, & Build Visual Player Reference Card
 
 1. Read `.cache/videos/<video_id>/roster_frames/roster_contact_sheet.jpg` via `read_file`.
 2. Verify which side of the court our team is playing on (near / far / left / right) and match each player in `data/team.json` to their visible shirt/jersey/outfit for this match.
 3. If the user hasn't already provided outfit tags for this match, show the identified players and ask the user to confirm before analyzing all chunks. Save the confirmed outfits to `.cache/videos/<video_id>/outfits.json`.
+4. **Build the reusable visual `player_reference_card.jpg`** (used in Pass 1 and Pass 2 so every subagent sees actual high-res photos of all players, not just text descriptions):
+   ```powershell
+   # Step 2a: Extract 0.1-grid overlaid 1080p frames + starter template
+   python -m pipeline.build_reference_card --propose --video-id "<video_id>"
+   ```
+   Read the generated `grid_*.jpg` frames via `read_file`, fill each player's normalized `(cx, cy, boxW, boxH)` + outfit subtitle into `.cache/audit/<match-id>/ref_crops.json`, then render the clean reference card:
+   ```powershell
+   # Step 2b: Render crisp player_reference_card.jpg
+   python -m pipeline.build_reference_card --spec ".cache/audit/<match-id>/ref_crops.json"
+   ```
+   Inspect `player_reference_card.jpg` via `read_file` to confirm every player is centered cleanly with no overlapping teammates.
 
 ## Step 3: Analyze Chunks in Parallel (Antigravity Quota)
 
