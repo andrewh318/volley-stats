@@ -19,6 +19,7 @@ web/.vite/
 # Secrets & local env
 .env
 .env.local
+.wrangler/
 worker/.dev.vars
 worker/node_modules/
 worker/.wrangler/
