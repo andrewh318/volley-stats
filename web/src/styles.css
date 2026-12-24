@@ -527,21 +527,23 @@ table.stat-table {
 .modal-backdrop {
   position: fixed;
   inset: 0;
-  background: rgba(15, 23, 42, 0.78);
+  background: rgba(15, 23, 42, 0.84);
   z-index: 100;
   display: grid;
   place-items: center;
-  padding: 16px;
+  padding: 12px;
+  overflow-y: auto;
 }
 
 .modal-card {
-  width: min(880px, 100%);
+  width: min(1320px, 96vw, calc((100dvh - 140px) * 16 / 9));
+  min-width: min(320px, 100%);
   background: #0f172a;
   color: #fff;
   border-radius: 16px;
   overflow: hidden;
-  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.5);
-  border: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
+  border: 1px solid rgba(255, 255, 255, 0.14);
 }
 
 .modal-top {
@@ -549,7 +551,7 @@ table.stat-table {
   align-items: center;
   justify-content: space-between;
   gap: 12px;
-  padding: 14px 18px;
+  padding: 11px 16px;
   border-bottom: 1px solid rgba(255, 255, 255, 0.1);
 }
 
@@ -569,12 +571,25 @@ table.stat-table {
 }
 
 .modal-bottom {
-  padding: 14px 18px;
+  padding: 11px 16px;
   display: flex;
   flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
-  gap: 12px;
+  gap: 10px;
+}
+
+.modal-note {
+  font-size: 13px;
+  color: #cbd5e1;
+  flex: 1 1 260px;
+}
+
+.modal-controls {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  align-items: center;
 }
 
 .modal-btn {
@@ -624,5 +639,40 @@ table.stat-table {
   }
   .hl-actions {
     justify-content: flex-start;
+  }
+  .modal-backdrop {
+    padding: 6px;
+  }
+  .modal-card {
+    width: 100%;
+    border-radius: 12px;
+  }
+  .modal-top,
+  .modal-bottom {
+    padding: 10px 12px;
+    gap: 8px;
+  }
+  .modal-btn {
+    padding: 6px 10px;
+    font-size: 12px;
+  }
+  .modal-controls {
+    width: 100%;
+    justify-content: space-between;
+  }
+}
+
+@media (max-height: 500px) {
+  .modal-backdrop {
+    padding: 4px;
+    align-items: start;
+  }
+  .modal-card {
+    width: min(96vw, calc((100dvh - 132px) * 16 / 9));
+    border-radius: 10px;
+  }
+  .modal-top,
+  .modal-bottom {
+    padding: 6px 12px;
   }
 }

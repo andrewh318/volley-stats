@@ -25,6 +25,16 @@ export function YoutubeModal({
     setCopied(false);
   }, [ev?.id, ev?.matchId]);
 
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') onClose();
+      else if (e.key === 'ArrowLeft' && currentIndex > 0) onSelectIndex(currentIndex - 1);
+      else if (e.key === 'ArrowRight' && currentIndex < events.length - 1) onSelectIndex(currentIndex + 1);
+    };
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, [currentIndex, events.length, onClose, onSelectIndex]);
+
   if (!ev) return null;
 
   const embedUrl = `https://www.youtube.com/embed/${ev.youtubeId}?start=${ev.startAtSec}&autoplay=1&rel=0`;
@@ -68,10 +78,10 @@ export function YoutubeModal({
         </div>
 
         <div className="modal-bottom">
-          <div style={{ fontSize: 13, color: '#cbd5e1', maxWidth: 420 }}>
+          <div className="modal-note">
             {ev.note || 'Jumping 3 seconds before contact for context.'}
           </div>
-          <div style={{ display: 'flex', gap: 8, flexWrap: 'wrap' }}>
+          <div className="modal-controls">
             <button
               className="modal-btn"
               disabled={currentIndex <= 0}
