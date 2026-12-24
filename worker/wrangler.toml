@@ -1,0 +1,8 @@
+name = "volley-stats-flags"
+main = "src/index.ts"
+compatibility_date = "2026-01-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "volley-stats-flags"
+database_id = "fb7cd5b6-eae9-4a05-b749-b1febe8191d7"

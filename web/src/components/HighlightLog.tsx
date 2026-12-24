@@ -1,13 +1,16 @@
 import { useMemo, useState } from 'react';
-import { Check, ExternalLink, Link2, Play, Sparkles } from 'lucide-react';
+import { Check, ExternalLink, Flag, Link2, Play, Sparkles } from 'lucide-react';
 import type { EnrichedEvent, PlayerInfo } from '../types';
 import { buildHighlightShareUrl, copyTextToClipboard } from '../share';
+import { flagKey, type PublicFlag } from '../flagsApi';
 
 interface Props {
   events: EnrichedEvent[];
   players?: PlayerInfo[];
   hidePlayerFilter?: boolean;
+  openFlagsByKey?: Record<string, PublicFlag[]>;
   onPlayQueue: (queue: EnrichedEvent[], startIndex: number) => void;
+  onFlagEvent?: (ev: EnrichedEvent) => void;
   onSelectPlayer?: (playerId: string) => void;
 }
 
@@ -43,7 +46,9 @@ export function HighlightLog({
   events,
   players,
   hidePlayerFilter = false,
+  openFlagsByKey = {},
   onPlayQueue,
+  onFlagEvent,
   onSelectPlayer,
 }: Props) {
   const [highlightsOnly, setHighlightsOnly] = useState(true);
@@ -148,6 +153,8 @@ export function HighlightLog({
             const badge = badgeForEvent(ev);
             const rowKey = `${ev.id}-${ev.matchId}-${ev.setNumber}`;
             const isCopied = copiedKey === rowKey;
+            const flagsForRow = openFlagsByKey[flagKey(ev.matchId, ev.id)] || [];
+            const isFlagged = flagsForRow.length > 0;
             return (
               <div className="highlight-row" key={rowKey}>
                 <div className="time-chip">{ev.timestampLabel}</div>
@@ -176,6 +183,14 @@ export function HighlightLog({
                       {ev.matchTitle} · Set {ev.setNumber}
                       {ev.scoreAfter ? ` · ${ev.scoreAfter.us}-${ev.scoreAfter.them}` : ''}
                     </span>
+                    {isFlagged && (
+                      <span
+                        className="pill pill-warn"
+                        title={`Flagged for review (${flagsForRow.map((f) => f.issueType.replace('_', ' ')).join(', ')})`}
+                      >
+                        <Flag size={10} /> Flagged{flagsForRow.length > 1 ? ` (${flagsForRow.length})` : ''}
+                      </span>
+                    )}
                     {ev.confidence === 'low' && (
                       <span className="pill pill-warn" title="Flagged as lower visual confidence">
                         Review?
@@ -197,6 +212,15 @@ export function HighlightLog({
                     {isCopied ? <Check size={12} /> : <Link2 size={12} />}
                     {isCopied ? 'Copied!' : 'Copy Link'}
                   </button>
+                  {onFlagEvent && (
+                    <button
+                      className={`btn-yt ${isFlagged ? 'btn-flagged' : ''}`}
+                      onClick={() => onFlagEvent(ev)}
+                      title="Report an issue with this highlight"
+                    >
+                      <Flag size={12} /> Flag
+                    </button>
+                  )}
                   <a className="btn-yt" href={ev.youtubeUrl} target="_blank" rel="noreferrer">
                     YouTube <ExternalLink size={12} />
                   </a>

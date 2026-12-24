@@ -5,6 +5,8 @@ import type { CompiledMatch, DashboardData, EnrichedEvent, PlayerStatsRow } from
 import { StatTable } from './components/StatTable';
 import { HighlightLog } from './components/HighlightLog';
 import { YoutubeModal } from './components/YoutubeModal';
+import { FlagModal } from './components/FlagModal';
+import { fetchOpenFlags, flagKey, type PublicFlag } from './flagsApi';
 
 const data = rawData as unknown as DashboardData;
 
@@ -153,7 +155,27 @@ export function App() {
   const [playerModal, setPlayerModal] = useState<{ queue: EnrichedEvent[]; index: number } | null>(() =>
     resolveDeepLinkQueue(parseHash())
   );
+  const [flaggingEvent, setFlaggingEvent] = useState<EnrichedEvent | null>(null);
+  const [openFlags, setOpenFlags] = useState<PublicFlag[]>([]);
   const [selectedSetNum, setSelectedSetNum] = useState<number | 'all'>('all');
+
+  useEffect(() => {
+    fetchOpenFlags()
+      .then((flags) => setOpenFlags(flags))
+      .catch(() => {
+        // Non-blocking: dashboard works offline/without flags API
+      });
+  }, []);
+
+  const openFlagsByKey = useMemo(() => {
+    const map: Record<string, PublicFlag[]> = {};
+    for (const f of openFlags) {
+      const k = flagKey(f.matchId, f.eventId);
+      if (!map[k]) map[k] = [];
+      map[k].push(f);
+    }
+    return map;
+  }, [openFlags]);
 
   useEffect(() => {
     const onHash = () => {
@@ -333,7 +355,9 @@ export function App() {
               <HighlightLog
                 events={data.allEvents}
                 players={data.team.players}
+                openFlagsByKey={openFlagsByKey}
                 onPlayQueue={openQueue}
+                onFlagEvent={setFlaggingEvent}
                 onSelectPlayer={openPlayer}
               />
             </section>
@@ -443,7 +467,9 @@ export function App() {
                     : activeMatch.sets.find((s) => s.setNumber === selectedSetNum)?.events || []
                 }
                 players={data.team.players}
+                openFlagsByKey={openFlagsByKey}
                 onPlayQueue={openQueue}
+                onFlagEvent={setFlaggingEvent}
                 onSelectPlayer={openPlayer}
               />
             </section>
@@ -543,7 +569,9 @@ export function App() {
               <HighlightLog
                 events={activePlayerEvents}
                 hidePlayerFilter
+                openFlagsByKey={openFlagsByKey}
                 onPlayQueue={openQueue}
+                onFlagEvent={setFlaggingEvent}
               />
             </section>
           </>
@@ -555,8 +583,25 @@ export function App() {
           events={playerModal.queue}
           currentIndex={playerModal.index}
           preferPlayerShareUrl={route.view === 'player'}
+          isCurrentFlagged={
+            !!playerModal.queue[playerModal.index] &&
+            (openFlagsByKey[
+              flagKey(playerModal.queue[playerModal.index].matchId, playerModal.queue[playerModal.index].id)
+            ]?.length || 0) > 0
+          }
+          suspendHotkeys={flaggingEvent !== null}
           onSelectIndex={selectModalIndex}
+          onFlagEvent={setFlaggingEvent}
           onClose={closeModal}
+        />
+      )}
+
+      {flaggingEvent && (
+        <FlagModal
+          event={flaggingEvent}
+          players={data.team.players}
+          onSubmitted={(created) => setOpenFlags((prev) => [created, ...prev])}
+          onClose={() => setFlaggingEvent(null)}
         />
       )}
     </div>

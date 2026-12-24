@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { Check, ChevronLeft, ChevronRight, ExternalLink, Link2, X } from 'lucide-react';
+import { Check, ChevronLeft, ChevronRight, ExternalLink, Flag, Link2, X } from 'lucide-react';
 import type { EnrichedEvent } from '../types';
 import { buildHighlightShareUrl, copyTextToClipboard } from '../share';
 
@@ -7,7 +7,10 @@ interface Props {
   events: EnrichedEvent[];
   currentIndex: number;
   preferPlayerShareUrl?: boolean;
+  isCurrentFlagged?: boolean;
+  suspendHotkeys?: boolean;
   onSelectIndex: (idx: number) => void;
+  onFlagEvent?: (ev: EnrichedEvent) => void;
   onClose: () => void;
 }
 
@@ -15,7 +18,10 @@ export function YoutubeModal({
   events,
   currentIndex,
   preferPlayerShareUrl = false,
+  isCurrentFlagged = false,
+  suspendHotkeys = false,
   onSelectIndex,
+  onFlagEvent,
   onClose,
 }: Props) {
   const [copied, setCopied] = useState(false);
@@ -26,6 +32,7 @@ export function YoutubeModal({
   }, [ev?.id, ev?.matchId]);
 
   useEffect(() => {
+    if (suspendHotkeys) return;
     const onKey = (e: KeyboardEvent) => {
       if (e.key === 'Escape') onClose();
       else if (e.key === 'ArrowLeft' && currentIndex > 0) onSelectIndex(currentIndex - 1);
@@ -33,7 +40,7 @@ export function YoutubeModal({
     };
     window.addEventListener('keydown', onKey);
     return () => window.removeEventListener('keydown', onKey);
-  }, [currentIndex, events.length, onClose, onSelectIndex]);
+  }, [currentIndex, events.length, onClose, onSelectIndex, suspendHotkeys]);
 
   if (!ev) return null;
 
@@ -107,6 +114,19 @@ export function YoutubeModal({
               {copied ? <Check size={14} /> : <Link2 size={14} />}
               {copied ? 'Copied!' : 'Copy Link'}
             </button>
+            {onFlagEvent && (
+              <button
+                className="modal-btn"
+                onClick={() => onFlagEvent(ev)}
+                style={
+                  isCurrentFlagged
+                    ? { background: 'rgba(217, 119, 6, 0.25)', borderColor: '#f59e0b', color: '#fde68a' }
+                    : undefined
+                }
+              >
+                <Flag size={14} /> {isCurrentFlagged ? 'Flagged' : 'Flag'}
+              </button>
+            )}
             <a
               className="modal-btn"
               href={ev.youtubeUrl}

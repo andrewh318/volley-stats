@@ -16,14 +16,14 @@ WEB_GEN_PATH = REPO_ROOT / "web" / "src" / "generated" / "dashboard-data.json"
 
 
 def apply_fixes(match: dict[str, Any], fixes: list[dict[str, Any]]) -> list[dict[str, Any]]:
-    """Apply a list of event-level audit fixes in place and return applied change log."""
-    by_id: dict[str, tuple[int, dict[str, Any]]] = {}
+    """Apply a list of event-level audit fixes (edits or deletions) in place and return applied change log."""
+    by_id: dict[str, tuple[int, dict[str, Any], dict[str, Any]]] = {}
     for s in match.get("sets", []):
         snum = int(s["setNumber"])
         for r in s.get("rallies", []):
             for ev in r.get("events", []):
-                by_id[f"s{snum}:{ev['id']}"] = (snum, ev)
-                by_id[ev["id"]] = (snum, ev)
+                by_id[f"s{snum}:{ev['id']}"] = (snum, r, ev)
+                by_id[ev["id"]] = (snum, r, ev)
 
     applied: list[dict[str, Any]] = []
     for fx in fixes:
@@ -35,8 +35,27 @@ def apply_fixes(match: dict[str, Any], fixes: list[dict[str, Any]]) -> list[dict
             print(f"[audit] WARNING: eventId '{eid}' (set {set_hint}) not found; skipping.")
             continue
 
-        snum, ev = target
+        snum, rally, ev = target
+        if fx.get("deleteEvent"):
+            rally["events"] = [e for e in rally.get("events", []) if e["id"] != ev["id"]]
+            applied.append(
+                {
+                    "setNumber": snum,
+                    "eventId": eid,
+                    "timestampSec": ev["timestampSec"],
+                    "changes": {"deleted": (f"{ev['playerId']} {ev['category']}/{ev['outcome']}", "REMOVED")},
+                    "reason": fx.get("reason", "Removed false event"),
+                }
+            )
+            continue
+
         changes: dict[str, Any] = {}
+
+        if "newTimestampSec" in fx and fx["newTimestampSec"] is not None:
+            new_ts = round(float(fx["newTimestampSec"]), 1)
+            if new_ts != ev["timestampSec"]:
+                changes["timestampSec"] = (ev["timestampSec"], new_ts)
+                ev["timestampSec"] = new_ts
 
         if "newPlayerId" in fx and fx["newPlayerId"]:
             new_pid = str(fx["newPlayerId"]).strip().lower()

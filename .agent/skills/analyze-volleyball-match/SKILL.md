@@ -36,6 +36,8 @@ This downloads the set to `.cache/videos/<video_id>/source.mp4`, generates a 6-f
 
 ## Step 3: Analyze Chunks in Parallel (Antigravity Quota)
 
+Before spawning subagents, **always read `.agent/rules/analysis-lessons.md`** and include its active guardrails in both Pass 1 and Pass 2 subagent prompts so past lessons are applied automatically to every new match.
+
 Fan out across subagents (one per 1–2 chunks) using `invoke_subagent` (`TypeName: "self"` or custom analyzer). Give each subagent:
 - The exact chunk `.mp4` path(s) to read with `read_file`.
 - The exact `ourCourtSide` and `outfits` mapping for all players on our team (and tell it to ignore opponent touches except for determining `pointWinner` and whether our serve was an `ace` or our spike was a `kill` / `in_play` / `blocked`).

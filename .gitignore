@@ -16,6 +16,13 @@ web/node_modules/
 web/dist/
 web/.vite/
 
+# Secrets & local env
+.env
+.env.local
+worker/.dev.vars
+worker/node_modules/
+worker/.wrangler/
+
 # OS / Editor
 .DS_Store
 Thumbs.db
